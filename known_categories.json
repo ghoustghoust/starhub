@@ -190,5 +190,6 @@
  "Overstar66/prompt-workbench": "prompt",
  "nregret/Comfyui-Anima-Tools": "image",
  "Lee-xeo/Claude-Cage": "finance",
- "bilibili/GPT-SoVITS": "video"
+ "bilibili/GPT-SoVITS": "video",
+ "T8mars/AI-Pose-Workbench-T8": "tools"
 }

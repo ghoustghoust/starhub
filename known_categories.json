@@ -191,5 +191,7 @@
  "nregret/Comfyui-Anima-Tools": "image",
  "Lee-xeo/Claude-Cage": "finance",
  "bilibili/GPT-SoVITS": "video",
- "T8mars/AI-Pose-Workbench-T8": "tools"
+ "T8mars/AI-Pose-Workbench-T8": "tools",
+ "tidain/YunX-Desktop": "assistant",
+ "GladosAI/female-appearance-atlas": "tools"
 }

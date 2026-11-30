@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "updated_at": "2026-11-29T08:32:20.275676Z",
+ "updated_at": "2026-11-30T09:42:02.332355Z",
  "map": {
   "lijigang/ljg-skills": "agent",
   "Minireel/HGhub": "video",
@@ -194,7 +194,9 @@
   "nregret/Comfyui-Anima-Tools": "image",
   "Lee-xeo/Claude-Cage": "finance",
   "bilibili/GPT-SoVITS": "video",
-  "T8mars/AI-Pose-Workbench-T8": "tools"
+  "T8mars/AI-Pose-Workbench-T8": "tools",
+  "tidain/YunX-Desktop": "assistant",
+  "GladosAI/female-appearance-atlas": "tools"
  },
  "labels": {
   "agent": "AI Agent & Skills",

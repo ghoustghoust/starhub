@@ -755,5 +755,8 @@
  "bazongotalato-cyber/coregold-usdt-vcc-us-uk-saas-expansion-ads-billing-guide": "随着Ace Waves等AI初创企业不断募集新一轮资金（2026年11月30日宣布融资1000万美元），以扩大在美国和英国的发展，正在向西方市场拓展的建设者和增长团队在SaaS、云服务和广告结账时，需要可靠的美国发行的BIN卡。",
  "DicSeek/gemlatch": "Turn Gemini Web into a local Coding Agent or a 0-token-wait subagent for Claude Code, Cursor & Antigravity — Zero plugins, 100% official MCP, single Rust binary, any language, sandboxed patch & rollback | 把 Gemini 网页端变成你的本地 Coding Agent 与省额子代理",
  "sojibyyy6-lab/coregold-usdt-vcc-autonomous-finance-agents-reconciliation-guide": "到2026年11月底，随着AccountsIQ等平台推出用于处理手动财务任务的AI智能体，干净的下游支付结构——即使用USDT（TRC20）注资以及按项目分配CoreGold虚拟卡——将让费用对账变得轻而易举。",
- "yaojingang/boss-ai": "BOSS AI｜团队 AI 工作台账与 OKR 目标管理。汇总 Codex、Claude Code 用量、任务与产出，支持日报、价值评估、Git / Skill / Agent 接入和企业独立部署。"
+ "yaojingang/boss-ai": "BOSS AI｜团队 AI 工作台账与 OKR 目标管理。汇总 Codex、Claude Code 用量、任务与产出，支持日报、价值评估、Git / Skill / Agent 接入和企业独立部署。",
+ "BaaRai/ARTEX": "ARTEX：AI 自主渗透测试系统。支持自托管、模型无关，并提供基于证据的检测结果。Autumn-27/ARTEX 的社区延续项目，采用 AGPL-3.0 许可协议。",
+ "jwuthri-cloud/QuireAi": "一款 Jupyter 的 AI 原生 Notebook IDE。Claude、Codex 或 opencode 可读取你的实时内核状态，编辑并运行单元格，并行尝试多种方法。同时支持步进调试器、变量资源管理器、带差异对比的 Git、终端、富输出、小部件、查找替换以及导出功能。本地运行，纯 .ipynb 格式。",
+ "Horace-Maxwell/factpack": "📰 Your personal daily news briefing agent. Reads 400+ sources overnight and sends one short, checked brief with links to your chat. Self-hosted, <$1/day. | 个人每日新闻简报助手"
 }

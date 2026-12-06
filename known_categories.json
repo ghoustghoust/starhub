@@ -195,5 +195,6 @@
  "tidain/YunX-Desktop": "assistant",
  "GladosAI/female-appearance-atlas": "tools",
  "anefzaoui/misterdownloadmanager": "download",
- "VaneAi888/vane-gpt-image-skills": "agent"
+ "VaneAi888/vane-gpt-image-skills": "agent",
+ "storyAura/Penna": "assistant"
 }

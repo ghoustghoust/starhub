@@ -172,6 +172,7 @@ export function filterData(){
   const cmp = {
     'relevant': (a,b)=>(b._score||0)-(a._score||0) || b.stars-a.stars,
     'starred': (a,b)=>(b.starred_at||'').localeCompare(a.starred_at||''),
+    'starred-asc': (a,b)=>(a.starred_at||'').localeCompare(b.starred_at||''),
     'stars-desc': (a,b)=>b.stars-a.stars,
     'stars-asc': (a,b)=>a.stars-b.stars,
     'recent': (a,b)=>(b.pushed_at||'').localeCompare(a.pushed_at||''),

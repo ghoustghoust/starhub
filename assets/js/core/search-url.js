@@ -2,7 +2,7 @@ import { CATS, state } from './state.js';
 
 const LOCAL_KEYS = ['cat', 'lang', 'star', 'sort', 'updated', 'topic'];
 const GLOBAL_KEYS = ['glang', 'gsort'];
-const SORTS = new Set(['stars-desc', 'stars-asc', 'relevant', 'starred', 'recent', 'name']);
+const SORTS = new Set(['stars-desc', 'stars-asc', 'relevant', 'starred', 'starred-asc', 'recent', 'name']);
 const GLOBAL_SORTS = new Set(['best-match', 'stars', 'updated']);
 const STAR_RANGES = new Set(['all', 'lt1k', '1k10k', '10k100k', 'gt100k']);
 const UPDATES = new Set(['week', 'month']);

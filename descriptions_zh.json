@@ -758,5 +758,12 @@
  "yaojingang/boss-ai": "BOSS AI｜团队 AI 工作台账与 OKR 目标管理。汇总 Codex、Claude Code 用量、任务与产出，支持日报、价值评估、Git / Skill / Agent 接入和企业独立部署。",
  "BaaRai/ARTEX": "ARTEX：AI 自主渗透测试系统。支持自托管、模型无关，并提供基于证据的检测结果。Autumn-27/ARTEX 的社区延续项目，采用 AGPL-3.0 许可协议。",
  "jwuthri-cloud/QuireAi": "一款 Jupyter 的 AI 原生 Notebook IDE。Claude、Codex 或 opencode 可读取你的实时内核状态，编辑并运行单元格，并行尝试多种方法。同时支持步进调试器、变量资源管理器、带差异对比的 Git、终端、富输出、小部件、查找替换以及导出功能。本地运行，纯 .ipynb 格式。",
- "Horace-Maxwell/factpack": "📰 Your personal daily news briefing agent. Reads 400+ sources overnight and sends one short, checked brief with links to your chat. Self-hosted, <$1/day. | 个人每日新闻简报助手"
+ "Horace-Maxwell/factpack": "📰 Your personal daily news briefing agent. Reads 400+ sources overnight and sends one short, checked brief with links to your chat. Self-hosted, <$1/day. | 个人每日新闻简报助手",
+ "microsoft/graphrag": "模块化图检索增强生成（RAG）系统",
+ "googleapis/mcp-toolbox": "MCP Toolbox for Databases 是一个用于数据库的开源 MCP 服务器。",
+ "mrnote-ai/MRNote": "MRNote 远不止是 Notion、Miro 或 Microsoft Office 的替代品。它是一个下一代 AI 工作区，将写作、绘图、规划，以及对 Word、Excel、PowerPoint 和 PDF 文件的真实编辑功能整合在一起。MRNote 基于开源编辑器构建，支持协作，开箱即用。它脱胎于 MR Office（在 GitHub 上拥有 5000+ 星标）。",
+ "d3xvn/pawn": "参数量仅为 0.94M 的棋类 Transformer 模型，无需搜索即可对弈：在 DeepMind 的谜题基准测试中得分 74.6%",
+ "RoninJournal/Dify-Ai-Webui-x64": "Dify AI WebUI 提供可移植的 x64 版 Windows 发行版，支持本地用户配置、启动时加载组件以及可选的快捷键设置。",
+ "Phasekruwrath/Dify-Ai-Webui-Portable": "Dify AI Webui 提供一个可移植的 Windows x64 软件包，支持本地配置、可选的覆盖层以及可重新映射的热键。",
+ "aporiafox/AI-Xue": "《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0）"
 }

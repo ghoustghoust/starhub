@@ -765,5 +765,9 @@
  "d3xvn/pawn": "参数量仅为 0.94M 的棋类 Transformer 模型，无需搜索即可对弈：在 DeepMind 的谜题基准测试中得分 74.6%",
  "RoninJournal/Dify-Ai-Webui-x64": "Dify AI WebUI 提供可移植的 x64 版 Windows 发行版，支持本地用户配置、启动时加载组件以及可选的快捷键设置。",
  "Phasekruwrath/Dify-Ai-Webui-Portable": "Dify AI Webui 提供一个可移植的 Windows x64 软件包，支持本地配置、可选的覆盖层以及可重新映射的热键。",
- "aporiafox/AI-Xue": "《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0）"
+ "aporiafox/AI-Xue": "《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0）",
+ "onuncapca1973/patchmind-free-api-for-blender": "专用于Blender的免费AI工具，仅编辑你选中的内容：绘制区域、选择面或点击对象，即可重贴图、重新风格化、雕刻或替换。无需API密钥。",
+ "DominikScholz/walzer": "Three.js 版音频：在实时编辑器中用几行 JavaScript 代码编写歌曲，然后通过一个小型 Rust/WASM 引擎在任意应用中播放。AI 优先，采用 MIT 许可证。",
+ "iamvista/awesome-academic-map-tw": "臺灣學術研究資源地圖：給研究生與研究者的十站研究路線，每站整理可用的 AI 工具與使用界線（繁中／简中／English／日本語）",
+ "yanstd888/9routerx-vscode": "9RouterX VS Code 扩展 – 模型选择器、状态栏、仪表板链接"
 }

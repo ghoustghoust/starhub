@@ -769,5 +769,7 @@
  "onuncapca1973/patchmind-free-api-for-blender": "专用于Blender的免费AI工具，仅编辑你选中的内容：绘制区域、选择面或点击对象，即可重贴图、重新风格化、雕刻或替换。无需API密钥。",
  "DominikScholz/walzer": "Three.js 版音频：在实时编辑器中用几行 JavaScript 代码编写歌曲，然后通过一个小型 Rust/WASM 引擎在任意应用中播放。AI 优先，采用 MIT 许可证。",
  "iamvista/awesome-academic-map-tw": "臺灣學術研究資源地圖：給研究生與研究者的十站研究路線，每站整理可用的 AI 工具與使用界線（繁中／简中／English／日本語）",
- "yanstd888/9routerx-vscode": "9RouterX VS Code 扩展 – 模型选择器、状态栏、仪表板链接"
+ "yanstd888/9routerx-vscode": "9RouterX VS Code 扩展 – 模型选择器、状态栏、仪表板链接",
+ "erkamyaman/sleepytoken": "在你睡觉时，利用你剩余的AI代币，将笔记中的想法转化为项目。",
+ "Harsh0704H/unsloth-windows-local-ai-dalelor": "Unsloth Windows 本地 AI 戴尔：Windows 本地 AI 环境的搭建与运行。"
 }

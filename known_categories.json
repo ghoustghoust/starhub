@@ -197,5 +197,7 @@
  "anefzaoui/misterdownloadmanager": "download",
  "VaneAi888/vane-gpt-image-skills": "agent",
  "storyAura/Penna": "assistant",
- "yuan278501381/Tools3000": "video"
+ "yuan278501381/Tools3000": "video",
+ "google-gemini/demolab": "tools",
+ "microsoft/FreeHand": "coding"
 }

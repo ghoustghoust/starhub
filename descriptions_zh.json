@@ -771,5 +771,19 @@
  "iamvista/awesome-academic-map-tw": "臺灣學術研究資源地圖：給研究生與研究者的十站研究路線，每站整理可用的 AI 工具與使用界線（繁中／简中／English／日本語）",
  "yanstd888/9routerx-vscode": "9RouterX VS Code 扩展 – 模型选择器、状态栏、仪表板链接",
  "erkamyaman/sleepytoken": "在你睡觉时，利用你剩余的AI代币，将笔记中的想法转化为项目。",
- "Harsh0704H/unsloth-windows-local-ai-dalelor": "Unsloth Windows 本地 AI 戴尔：Windows 本地 AI 环境的搭建与运行。"
+ "Harsh0704H/unsloth-windows-local-ai-dalelor": "Unsloth Windows 本地 AI 戴尔：Windows 本地 AI 环境的搭建与运行。",
+ "google/langextract": "使用大语言模型从不结构化文本中提取结构化信息的 Python 库，支持精确的来源溯源与交互式可视化。",
+ "QuarkLocksmithDetect/AI-Engineering-Lab": "AI工程实验室收集了关于大语言模型、检索增强生成（RAG）以及实际应用AI智能体的教程和示例项目。",
+ "PolygonSwordsmanKink/GPT-Crawler-Site-Knowledge": "GPT 爬虫可将网站文本收集为知识文件，并上传至自定义 GPT 或助手。",
+ "Manevoappraise/TanStack-AI-SDK": "TanStack AI 是一个类型安全的 TypeScript SDK，用于构建与提供商无关的流式聊天、智能体和多模态应用。",
+ "MayorBurst81/TanStack-AI-Toolkit": "TanStack AI 帮助 TypeScript 开发人员构建跨 AI 提供商的流式聊天、类型化工具、智能体和多模态体验。",
+ "raingracklegive/AI-Engineering-Workshop": "AI工程工作坊汇集了涵盖大语言模型（LLMs）、检索增强生成（RAG）、MCP以及AI智能体的实操教程和项目。",
+ "PentagonHunterSpike/GPT-Crawler-Knowledge": "GPT爬虫将来自一个或多个URL的网站内容转换为知识文件，用于自定义GPT和助手。",
+ "MassLab-SII/WorldAAKit": "WorldAA 面向世界模型的统一评估工具包，涵盖视觉理解、视频生成、交互式世界响应以及机器人控制。",
+ "woodti/noda": "诺达画板 (Noda) — 纯 Swift 原生 macOS 无限白板与架构画图工具，手绘/架构双风格、思维导图、表格与 AI Skills | Pure Swift native macOS whiteboard & diagramming app (Excalidraw × Draw.io, local-first & AI-native).",
+ "tumutuk979-cpu/coregold-usdt-vcc-mission-rock-ai-summit-visa-hq-stablecoin-payment-rails-guide": "2026年12月4日，AI应用联盟在维萨全球总部举行Mission Rock AI峰会——探索CoreGold如何桥接链上USDT（TRC20）与美国发行的Visa和Mastercard虚拟卡，以赋能现代商务。",
+ "edayeqeyex65-cloud/coregold-usdt-vcc-global-ai-ad-transparency-cross-border-media-buying-guide": "2026年12月3日至4日，随着欧盟和北美监管机构加强对AI生成广告的监管，跨境媒体采购方通过隔离的、由美国CoreGold发行的虚拟卡来保障广告账户的持续运行。",
+ "sajib941go-rgb/coregold-usdt-vcc-akur8-gbm-actuarial-fintech-modeling-saas-billing-guide": "2026年12月4日，AI定价平台Akur8将梯度提升机（GBM）整合至精算工作流程中——查看定量分析师、金融科技开发者及数据团队如何通过CoreGold管理云计算与分析类SaaS服务。",
+ "gemmapatrick0694-netizen/coregold-usdt-vcc-sky-net-genisys-ai-legacy-modernization-agency-billing-guide": "由a16z和ANRI支持的东京初创公司Sky Net于2026年12月4日推出Genisys，旨在数天内现代化改造遗留企业系统——查看敏捷开发机构和独立顾问如何使用CoreGold为客户工具预算进行隔离。",
+ "KenjiIra5580/coregold-usdt-vcc-columbia-journalism-sulzberger-media-ai-creator-billing-guide": "2026 年 12 月 6 日，来自《纽约时报》《福布斯》等 9 国的 32 位媒体高管入选哥伦比亚大学新闻学院 AI 创新项目——深度解析全球内容创作者、自媒体矩阵与海外运营团队如何用 CoreGold 虚拟卡 管好全栈 AI 创作工具与推广预算。"
 }

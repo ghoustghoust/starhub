@@ -1,7 +1,7 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-09T12:33:00.371661Z",
- "updated": "2026-12-09 20:33",
+ "generated_at": "2026-12-11T16:18:46.757015Z",
+ "updated": "2026-12-12 00:18",
  "summary": {
   "text": ""
  },
@@ -14,58 +14,10 @@
     "html_url": "https://github.com/ccch1mneyyy/dsh-Go",
     "desc": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
     "language": "Dart",
-    "stars": 41380,
+    "stars": 46281,
     "created_at": "2026-10-25",
-    "delta": 754,
-    "reason": "今日涨星 +754"
-   },
-   {
-    "name": "openui",
-    "owner": "thesysdev",
-    "full_name": "thesysdev/openui",
-    "html_url": "https://github.com/thesysdev/openui",
-    "desc": "生成式用户界面开放标准",
-    "language": "TypeScript",
-    "stars": 21909,
-    "created_at": "2024-12-02",
-    "delta": 753,
-    "reason": "今日涨星 +753"
-   },
-   {
-    "name": "ARTEX",
-    "owner": "BaaRai",
-    "full_name": "BaaRai/ARTEX",
-    "html_url": "https://github.com/BaaRai/ARTEX",
-    "desc": "ARTEX：AI 自主渗透测试系统。支持自托管、模型无关，并提供基于证据的检测结果。Autumn-27/ARTEX 的社区延续项目，采用 AGPL-3.0 许可协议。",
-    "language": "Go",
-    "stars": 35290,
-    "created_at": "2026-10-08",
-    "delta": 750,
-    "reason": "今日涨星 +750"
-   },
-   {
-    "name": "magpie",
-    "owner": "yetone",
-    "full_name": "yetone/magpie",
-    "html_url": "https://github.com/yetone/magpie",
-    "desc": "每个代理的模型。一处。来自菜单栏的 DeepSeek 上的 Codex、Kimi 上的 Claude Code。",
-    "language": "Go",
-    "stars": 47158,
-    "created_at": "2026-09-23",
-    "delta": 338,
-    "reason": "今日涨星 +338"
-   },
-   {
-    "name": "dsh-desktop",
-    "owner": "dataelement",
-    "full_name": "dataelement/dsh-desktop",
-    "html_url": "https://github.com/dataelement/dsh-desktop",
-    "desc": "DSHDesktop：DeepSeek Harness Desktop / DeepSeek Harness 桌面版",
-    "language": "JavaScript",
-    "stars": 20088,
-    "created_at": "2026-08-13",
-    "delta": 332,
-    "reason": "今日涨星 +332"
+    "delta": 4901,
+    "reason": "今日涨星 +4901"
    },
    {
     "name": "LangBot",
@@ -74,22 +26,58 @@
     "html_url": "https://github.com/langbot-app/LangBot",
     "desc": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
     "language": "Python",
-    "stars": 20287,
+    "stars": 22795,
     "created_at": "2022-12-07",
-    "delta": 291,
-    "reason": "今日涨星 +291"
+    "delta": 2508,
+    "reason": "今日涨星 +2508"
    },
    {
-    "name": "heretic",
-    "owner": "p-e-w",
-    "full_name": "p-e-w/heretic",
-    "html_url": "https://github.com/p-e-w/heretic",
-    "desc": "全自动消除语言模型审查",
-    "language": "Python",
-    "stars": 46511,
-    "created_at": "2025-09-21",
-    "delta": 166,
-    "reason": "今日涨星 +166"
+    "name": "ARTEX",
+    "owner": "BaaRai",
+    "full_name": "BaaRai/ARTEX",
+    "html_url": "https://github.com/BaaRai/ARTEX",
+    "desc": "ARTEX：AI 自主渗透测试系统。支持自托管、模型无关，并提供基于证据的检测结果。Autumn-27/ARTEX 的社区延续项目，采用 AGPL-3.0 许可协议。",
+    "language": "Go",
+    "stars": 37728,
+    "created_at": "2026-10-08",
+    "delta": 2438,
+    "reason": "今日涨星 +2438"
+   },
+   {
+    "name": "openui",
+    "owner": "thesysdev",
+    "full_name": "thesysdev/openui",
+    "html_url": "https://github.com/thesysdev/openui",
+    "desc": "生成式用户界面开放标准",
+    "language": "TypeScript",
+    "stars": 22689,
+    "created_at": "2024-12-02",
+    "delta": 780,
+    "reason": "今日涨星 +780"
+   },
+   {
+    "name": "magpie",
+    "owner": "yetone",
+    "full_name": "yetone/magpie",
+    "html_url": "https://github.com/yetone/magpie",
+    "desc": "每个代理的模型。一处。来自菜单栏的 DeepSeek 上的 Codex、Kimi 上的 Claude Code。",
+    "language": "Go",
+    "stars": 47877,
+    "created_at": "2026-09-23",
+    "delta": 719,
+    "reason": "今日涨星 +719"
+   },
+   {
+    "name": "dsh-desktop",
+    "owner": "dataelement",
+    "full_name": "dataelement/dsh-desktop",
+    "html_url": "https://github.com/dataelement/dsh-desktop",
+    "desc": "DSHDesktop：DeepSeek Harness Desktop / DeepSeek Harness 桌面版",
+    "language": "JavaScript",
+    "stars": 20498,
+    "created_at": "2026-08-13",
+    "delta": 410,
+    "reason": "今日涨星 +410"
    },
    {
     "name": "mcp-for-blender",
@@ -98,22 +86,10 @@
     "html_url": "https://github.com/ahujasid/mcp-for-blender",
     "desc": "社区插件，用于通过任意你选择的LLM来控制Blender 3D。与官方Blender基金会无关。",
     "language": "Python",
-    "stars": 38018,
+    "stars": 38344,
     "created_at": "2025-03-07",
-    "delta": 163,
-    "reason": "今日涨星 +163"
-   },
-   {
-    "name": "cua",
-    "owner": "trycua",
-    "full_name": "trycua/cua",
-    "html_url": "https://github.com/trycua/cua",
-    "desc": "通过开源驱动程序、跨操作系统车队以及培训、评估和数据生成的基准来扩展计算机使用2.0。",
-    "language": "Rust",
-    "stars": 35217,
-    "created_at": "2025-01-31",
-    "delta": 163,
-    "reason": "今日涨星 +163"
+    "delta": 326,
+    "reason": "今日涨星 +326"
    },
    {
     "name": "hypit",
@@ -122,22 +98,34 @@
     "html_url": "https://github.com/hypit-ai/hypit",
     "desc": "利用 AI 代理克隆任何病毒式传播的视频。不仅仅是脚本，而是完整的工作流程：换脸、配音、替换 B-roll，一条命令即可生成 100 个变体，让你轻松获得 1 亿播放量。",
     "language": "TypeScript",
-    "stars": 32924,
+    "stars": 33199,
     "created_at": "2026-07-29",
-    "delta": 121,
-    "reason": "今日涨星 +121"
+    "delta": 275,
+    "reason": "今日涨星 +275"
    },
    {
-    "name": "Octop",
-    "owner": "TencentCloud",
-    "full_name": "TencentCloud/Octop",
-    "html_url": "https://github.com/TencentCloud/Octop",
-    "desc": "更智能、自托管的人工智能助手——多用户、多代理。",
+    "name": "cua",
+    "owner": "trycua",
+    "full_name": "trycua/cua",
+    "html_url": "https://github.com/trycua/cua",
+    "desc": "通过开源驱动程序、跨操作系统车队以及培训、评估和数据生成的基准来扩展计算机使用2.0。",
+    "language": "Rust",
+    "stars": 35485,
+    "created_at": "2025-01-31",
+    "delta": 268,
+    "reason": "今日涨星 +268"
+   },
+   {
+    "name": "heretic",
+    "owner": "p-e-w",
+    "full_name": "p-e-w/heretic",
+    "html_url": "https://github.com/p-e-w/heretic",
+    "desc": "全自动消除语言模型审查",
     "language": "Python",
-    "stars": 13185,
-    "created_at": "2026-07-08",
-    "delta": 85,
-    "reason": "今日涨星 +85"
+    "stars": 46757,
+    "created_at": "2025-09-21",
+    "delta": 246,
+    "reason": "今日涨星 +246"
    },
    {
     "name": "oh-my-pi",
@@ -146,34 +134,10 @@
     "html_url": "https://github.com/can1357/oh-my-pi",
     "desc": "⌥ 终端的 AI 编码代理 — 哈希锚定编辑、优化工具利用、LSP、Python、浏览器、子代理等",
     "language": "TypeScript",
-    "stars": 40814,
+    "stars": 40986,
     "created_at": "2025-12-31",
-    "delta": 78,
-    "reason": "今日涨星 +78"
-   },
-   {
-    "name": "book-to-skill",
-    "owner": "virgiliojr94",
-    "full_name": "virgiliojr94/book-to-skill",
-    "html_url": "https://github.com/virgiliojr94/book-to-skill",
-    "desc": "将任何技术书籍 PDF 转换为 Claude Code 技能 — 可供您在工作时学习、参考和使用。",
-    "language": "Python",
-    "stars": 40050,
-    "created_at": "2026-05-01",
-    "delta": 76,
-    "reason": "今日涨星 +76"
-   },
-   {
-    "name": "prompt-optimizer",
-    "owner": "linshenkx",
-    "full_name": "linshenkx/prompt-optimizer",
-    "html_url": "https://github.com/linshenkx/prompt-optimizer",
-    "desc": "AI提示词优化器，用于撰写更优质的提示词并获得更出色的AI生成结果。",
-    "language": "TypeScript",
-    "stars": 43417,
-    "created_at": "2025-02-12",
-    "delta": 75,
-    "reason": "今日涨星 +75"
+    "delta": 172,
+    "reason": "今日涨星 +172"
    },
    {
     "name": "WeKnora",
@@ -182,46 +146,10 @@
     "html_url": "https://github.com/Tencent/WeKnora",
     "desc": "开源LLM知识平台：将原始文档变成可查询的RAG、自主推理代理和自我维护的Wiki。",
     "language": "Go",
-    "stars": 39191,
+    "stars": 39358,
     "created_at": "2025-07-22",
-    "delta": 73,
-    "reason": "今日涨星 +73"
-   },
-   {
-    "name": "Memori",
-    "owner": "MemoriLabs",
-    "full_name": "MemoriLabs/Memori",
-    "html_url": "https://github.com/MemoriLabs/Memori",
-    "desc": "Memori 是代理本机内存基础设施。与 LLM 无关的层，可将代理执行和对话转变为生产系统的结构化、持久状态。 Memori 专为企业打造，可与您已运行的数据基础架构配合使用，无需推倒重来，并可跨托管云、单租户云、VPC 和本地进行部署。",
-    "language": "Python",
-    "stars": 18299,
-    "created_at": "2025-07-24",
-    "delta": 72,
-    "reason": "今日涨星 +72"
-   },
-   {
-    "name": "AstrBot",
-    "owner": "AstrBotDevs",
-    "full_name": "AstrBotDevs/AstrBot",
-    "html_url": "https://github.com/AstrBotDevs/AstrBot",
-    "desc": "AI 智能体助手与开发框架，集成多 IM 平台、大模型、插件与 AI 能力，可作为 openclaw 的替代。",
-    "language": "Python",
-    "stars": 48189,
-    "created_at": "2022-12-08",
-    "delta": 69,
-    "reason": "今日涨星 +69"
-   },
-   {
-    "name": "replica-skill",
-    "owner": "Jakeschincariol",
-    "full_name": "Jakeschincariol/replica-skill",
-    "html_url": "https://github.com/Jakeschincariol/replica-skill",
-    "desc": "11 个免费 Claude 技能，可克隆任何应用：逆向工程、重建、测试漏洞，然后修复用户讨厌的问题。免费，MIT 开源协议。",
-    "language": "Python",
-    "stars": 11891,
-    "created_at": "2026-10-03",
-    "delta": 68,
-    "reason": "今日涨星 +68"
+    "delta": 167,
+    "reason": "今日涨星 +167"
    },
    {
     "name": "artcraft",
@@ -230,22 +158,94 @@
     "html_url": "https://github.com/storytold/artcraft",
     "desc": "ArtCraft是一款专为艺术家、设计师和电影制作人打造的创意制作引擎。",
     "language": "Rust",
-    "stars": 43344,
+    "stars": 43493,
     "created_at": "2022-03-31",
-    "delta": 65,
-    "reason": "今日涨星 +65"
+    "delta": 149,
+    "reason": "今日涨星 +149"
    },
    {
-    "name": "a2ui",
-    "owner": "a2ui-project",
-    "full_name": "a2ui-project/a2ui",
-    "html_url": "https://github.com/a2ui-project/a2ui",
-    "desc": "开源生成式UI框架：智能体流式传输布局数据，应用通过React、Angular、Lit、Flutter、SwiftUI和Jetpack Compose中的原生组件进行渲染。",
-    "language": "TypeScript",
-    "stars": 19587,
-    "created_at": "2025-09-24",
-    "delta": 63,
-    "reason": "今日涨星 +63"
+    "name": "book-to-skill",
+    "owner": "virgiliojr94",
+    "full_name": "virgiliojr94/book-to-skill",
+    "html_url": "https://github.com/virgiliojr94/book-to-skill",
+    "desc": "将任何技术书籍 PDF 转换为 Claude Code 技能 — 可供您在工作时学习、参考和使用。",
+    "language": "Python",
+    "stars": 40199,
+    "created_at": "2026-05-01",
+    "delta": 149,
+    "reason": "今日涨星 +149"
+   },
+   {
+    "name": "frigate",
+    "owner": "blakeblackshear",
+    "full_name": "blakeblackshear/frigate",
+    "html_url": "https://github.com/blakeblackshear/frigate",
+    "desc": "具有 IP 摄像机实时本地对象检测功能的 NVR",
+    "language": "Python",
+    "stars": 38496,
+    "created_at": "2019-01-26",
+    "delta": 144,
+    "reason": "今日涨星 +144"
+   },
+   {
+    "name": "langgraph",
+    "owner": "langchain-ai",
+    "full_name": "langchain-ai/langgraph",
+    "html_url": "https://github.com/langchain-ai/langgraph",
+    "desc": "构建弹性代理。",
+    "language": "Python",
+    "stars": 46184,
+    "created_at": "2023-08-09",
+    "delta": 141,
+    "reason": "今日涨星 +141"
+   },
+   {
+    "name": "Octop",
+    "owner": "TencentCloud",
+    "full_name": "TencentCloud/Octop",
+    "html_url": "https://github.com/TencentCloud/Octop",
+    "desc": "更智能、自托管的人工智能助手——多用户、多代理。",
+    "language": "Python",
+    "stars": 13323,
+    "created_at": "2026-07-08",
+    "delta": 138,
+    "reason": "今日涨星 +138"
+   },
+   {
+    "name": "langextract",
+    "owner": "google",
+    "full_name": "google/langextract",
+    "html_url": "https://github.com/google/langextract",
+    "desc": "使用大语言模型从不结构化文本中提取结构化信息的 Python 库，支持精确的来源溯源与交互式可视化。",
+    "language": "Python",
+    "stars": 39661,
+    "created_at": "2025-07-08",
+    "delta": 129,
+    "reason": "今日涨星 +129"
+   },
+   {
+    "name": "replica-skill",
+    "owner": "Jakeschincariol",
+    "full_name": "Jakeschincariol/replica-skill",
+    "html_url": "https://github.com/Jakeschincariol/replica-skill",
+    "desc": "11 个免费 Claude 技能，可克隆任何应用：逆向工程、重建、测试漏洞，然后修复用户讨厌的问题。免费，MIT 开源协议。",
+    "language": "Python",
+    "stars": 12018,
+    "created_at": "2026-10-03",
+    "delta": 127,
+    "reason": "今日涨星 +127"
+   },
+   {
+    "name": "Memori",
+    "owner": "MemoriLabs",
+    "full_name": "MemoriLabs/Memori",
+    "html_url": "https://github.com/MemoriLabs/Memori",
+    "desc": "Memori 是代理本机内存基础设施。与 LLM 无关的层，可将代理执行和对话转变为生产系统的结构化、持久状态。 Memori 专为企业打造，可与您已运行的数据基础架构配合使用，无需推倒重来，并可跨托管云、单租户云、VPC 和本地进行部署。",
+    "language": "Python",
+    "stars": 18423,
+    "created_at": "2025-07-24",
+    "delta": 124,
+    "reason": "今日涨星 +124"
    }
   ],
   "total": [
@@ -256,9 +256,9 @@
     "html_url": "https://github.com/morluto/rea",
     "desc": "使用代理对任何内容进行逆向工程，从应用程序行为到本机二进制文件。",
     "language": "TypeScript",
-    "stars": 494263,
+    "stars": 496441,
     "created_at": "2026-04-14",
-    "reason": "累计 49.4万星标"
+    "reason": "累计 49.6万星标"
    },
    {
     "name": "openclaw",
@@ -267,7 +267,7 @@
     "html_url": "https://github.com/openclaw/openclaw",
     "desc": "开源 AI 个人助手，跨任意操作系统与平台运行。",
     "language": "TypeScript",
-    "stars": 395912,
+    "stars": 396011,
     "created_at": "2025-11-24",
     "reason": "累计 39.6万星标"
    },
@@ -278,9 +278,9 @@
     "html_url": "https://github.com/obra/superpowers",
     "desc": "面向 AI Agent 的技能框架与软件开发方法论。",
     "language": "Shell",
-    "stars": 335255,
+    "stars": 336317,
     "created_at": "2025-10-09",
-    "reason": "累计 33.5万星标"
+    "reason": "累计 33.6万星标"
    },
    {
     "name": "ECC",
@@ -289,9 +289,9 @@
     "html_url": "https://github.com/affaan-m/ECC",
     "desc": "Agent 性能优化系统，整合技能、记忆、安全与代码研究。",
     "language": "JavaScript",
-    "stars": 319872,
+    "stars": 321200,
     "created_at": "2026-01-18",
-    "reason": "累计 32.0万星标"
+    "reason": "累计 32.1万星标"
    },
    {
     "name": "hermes-agent",
@@ -300,9 +300,9 @@
     "html_url": "https://github.com/NousResearch/hermes-agent",
     "desc": "会随使用不断进化的自适应 AI Agent。",
     "language": "Python",
-    "stars": 269528,
+    "stars": 270621,
     "created_at": "2025-07-22",
-    "reason": "累计 27.0万星标"
+    "reason": "累计 27.1万星标"
    },
    {
     "name": "firecrawl",
@@ -311,7 +311,7 @@
     "html_url": "https://github.com/firecrawl/firecrawl",
     "desc": "大规模网页搜索、抓取与交互的上下文 API。",
     "language": "TypeScript",
-    "stars": 218536,
+    "stars": 219346,
     "created_at": "2024-04-15",
     "reason": "累计 21.9万星标"
    },
@@ -322,7 +322,7 @@
     "html_url": "https://github.com/n8n-io/n8n",
     "desc": "公平代码的工作流自动化平台，原生集成 AI 能力。",
     "language": "TypeScript",
-    "stars": 213614,
+    "stars": 213846,
     "created_at": "2019-06-22",
     "reason": "累计 21.4万星标"
    },
@@ -333,9 +333,9 @@
     "html_url": "https://github.com/DietrichGebert/ponytail",
     "desc": "让你的人工智能代理像房间里最懒的高级开发人员一样思考。最好的代码是你从未编写过的代码。",
     "language": "JavaScript",
-    "stars": 207612,
+    "stars": 209057,
     "created_at": "2026-06-12",
-    "reason": "累计 20.8万星标"
+    "reason": "累计 20.9万星标"
    },
    {
     "name": "tensorflow",
@@ -344,7 +344,7 @@
     "html_url": "https://github.com/tensorflow/tensorflow",
     "desc": "Google 出品的开源机器学习框架。",
     "language": "C++",
-    "stars": 201464,
+    "stars": 201395,
     "created_at": "2015-11-07",
     "reason": "累计 20.1万星标"
    },
@@ -355,7 +355,7 @@
     "html_url": "https://github.com/ollama/ollama",
     "desc": "本地一键运行 DeepSeek、Qwen、Gemma 等大模型。",
     "language": "Go",
-    "stars": 189706,
+    "stars": 189946,
     "created_at": "2023-06-26",
     "reason": "累计 19.0万星标"
    },
@@ -366,7 +366,7 @@
     "html_url": "https://github.com/Significant-Gravitas/AutoGPT",
     "desc": "让 AI 普惠大众的自主智能体项目。",
     "language": "Python",
-    "stars": 188387,
+    "stars": 188446,
     "created_at": "2023-03-16",
     "reason": "累计 18.8万星标"
    },
@@ -377,7 +377,7 @@
     "html_url": "https://github.com/f/prompts.chat",
     "desc": "精选 ChatGPT 提示词合集，支持自托管。",
     "language": "MDX",
-    "stars": 179627,
+    "stars": 179851,
     "created_at": "2022-12-05",
     "reason": "累计 18.0万星标"
    },
@@ -388,7 +388,7 @@
     "html_url": "https://github.com/huggingface/transformers",
     "desc": "Hugging Face 模型框架，覆盖文本、视觉、音频多模态。",
     "language": "Python",
-    "stars": 169802,
+    "stars": 169793,
     "created_at": "2018-10-29",
     "reason": "累计 17.0万星标"
    },
@@ -399,7 +399,7 @@
     "html_url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
     "desc": "Stable Diffusion 的网页版图形界面。",
     "language": "Python",
-    "stars": 165424,
+    "stars": 165426,
     "created_at": "2022-08-22",
     "reason": "累计 16.5万星标"
    },
@@ -410,7 +410,7 @@
     "html_url": "https://github.com/langgenius/dify",
     "desc": "一站式构建 Agent 工作流与 RAG 管线的平台。",
     "language": "Python",
-    "stars": 162731,
+    "stars": 162856,
     "created_at": "2023-04-12",
     "reason": "累计 16.3万星标"
    },
@@ -421,7 +421,7 @@
     "html_url": "https://github.com/open-webui/open-webui",
     "desc": "友好的本地 AI 界面，支持 Ollama 与 OpenAI 接口。",
     "language": "Svelte",
-    "stars": 160604,
+    "stars": 160817,
     "created_at": "2023-10-06",
     "reason": "累计 16.1万星标"
    },
@@ -432,7 +432,7 @@
     "html_url": "https://github.com/Snailclimb/JavaGuide",
     "desc": "Java 面试与后端通用面试指南。",
     "language": "JavaScript",
-    "stars": 159835,
+    "stars": 159853,
     "created_at": "2018-05-07",
     "reason": "累计 16.0万星标"
    },
@@ -443,9 +443,9 @@
     "html_url": "https://github.com/Graphify-Labs/graphify",
     "desc": "将任何代码库及其文档、SQL 架构、配置和 PDF 转换为可查询的知识图。适用于 Claude Code、Cursor、Codex 和 Gemini CLI 的 /graphify 技能：本地确定性 AST 解析，每条边均已解释，无向量存储。",
     "language": "Python",
-    "stars": 158890,
+    "stars": 159806,
     "created_at": "2026-04-03",
-    "reason": "累计 15.9万星标"
+    "reason": "累计 16.0万星标"
    },
    {
     "name": "spec-kit",
@@ -454,7 +454,7 @@
     "html_url": "https://github.com/github/spec-kit",
     "desc": "帮助你入门「规格驱动开发」的工具集。",
     "language": "Python",
-    "stars": 154703,
+    "stars": 155111,
     "created_at": "2025-08-21",
     "reason": "累计 15.5万星标"
    },
@@ -465,22 +465,22 @@
     "html_url": "https://github.com/Comfy-Org/ComfyUI",
     "desc": "功能强大的模块化扩散模型 GUI 与后端。",
     "language": "Python",
-    "stars": 150617,
+    "stars": 150898,
     "created_at": "2023-01-17",
     "reason": "累计 15.1万星标"
    }
   ],
   "new": [
    {
-    "name": "AI-Xue",
-    "owner": "aporiafox",
-    "full_name": "aporiafox/AI-Xue",
-    "html_url": "https://github.com/aporiafox/AI-Xue",
-    "desc": "《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0）",
-    "language": "Typst",
-    "stars": 760,
-    "created_at": "2026-12-04",
-    "reason": "近 7 天新建 · 760星标"
+    "name": "sleepytoken",
+    "owner": "erkamyaman",
+    "full_name": "erkamyaman/sleepytoken",
+    "html_url": "https://github.com/erkamyaman/sleepytoken",
+    "desc": "在你睡觉时，利用你剩余的AI代币，将笔记中的想法转化为项目。",
+    "language": "Rust",
+    "stars": 803,
+    "created_at": "2026-12-08",
+    "reason": "近 7 天新建 · 803星标"
    },
    {
     "name": "patchmind-free-api-for-blender",
@@ -489,9 +489,9 @@
     "html_url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
     "desc": "专用于Blender的免费AI工具，仅编辑你选中的内容：绘制区域、选择面或点击对象，即可重贴图、重新风格化、雕刻或替换。无需API密钥。",
     "language": null,
-    "stars": 713,
+    "stars": 715,
     "created_at": "2026-12-07",
-    "reason": "近 7 天新建 · 713星标"
+    "reason": "近 7 天新建 · 715星标"
    },
    {
     "name": "walzer",
@@ -500,20 +500,9 @@
     "html_url": "https://github.com/DominikScholz/walzer",
     "desc": "Three.js 版音频：在实时编辑器中用几行 JavaScript 代码编写歌曲，然后通过一个小型 Rust/WASM 引擎在任意应用中播放。AI 优先，采用 MIT 许可证。",
     "language": "TypeScript",
-    "stars": 548,
+    "stars": 708,
     "created_at": "2026-12-07",
-    "reason": "近 7 天新建 · 548星标"
-   },
-   {
-    "name": "sleepytoken",
-    "owner": "erkamyaman",
-    "full_name": "erkamyaman/sleepytoken",
-    "html_url": "https://github.com/erkamyaman/sleepytoken",
-    "desc": "在你睡觉时，利用你剩余的AI代币，将笔记中的想法转化为项目。",
-    "language": "Rust",
-    "stars": 391,
-    "created_at": "2026-12-08",
-    "reason": "近 7 天新建 · 391星标"
+    "reason": "近 7 天新建 · 708星标"
    },
    {
     "name": "pawn",
@@ -522,9 +511,9 @@
     "html_url": "https://github.com/d3xvn/pawn",
     "desc": "参数量仅为 0.94M 的棋类 Transformer 模型，无需搜索即可对弈：在 DeepMind 的谜题基准测试中得分 74.6%",
     "language": "Python",
-    "stars": 338,
+    "stars": 363,
     "created_at": "2026-12-06",
-    "reason": "近 7 天新建 · 338星标"
+    "reason": "近 7 天新建 · 363星标"
    },
    {
     "name": "ai-image-upscaler",
@@ -533,9 +522,9 @@
     "html_url": "https://github.com/Onyxoacolander/ai-image-upscaler",
     "desc": "面向 Windows 系统的免费 AI 图像放大工具。使用本地模型将照片放大至 4 倍。无需云端处理，无上传限制，无需注册账号。",
     "language": null,
-    "stars": 176,
+    "stars": 171,
     "created_at": "2026-12-05",
-    "reason": "近 7 天新建 · 176星标"
+    "reason": "近 7 天新建 · 171星标"
    },
    {
     "name": "ai-crypto-signals",
@@ -544,31 +533,97 @@
     "html_url": "https://github.com/Oiltheexemplify/ai-crypto-signals",
     "desc": "适用于 Windows 的 AI 加密货币信号机器人。实时生成比特币（BTC）、以太坊（ETH）及主流山寨币的入场点、止盈位和止损位。支持以桌面应用或 Telegram 机器人的形式运行。",
     "language": null,
-    "stars": 176,
+    "stars": 171,
     "created_at": "2026-12-05",
-    "reason": "近 7 天新建 · 176星标"
+    "reason": "近 7 天新建 · 171星标"
    },
    {
-    "name": "awesome-academic-map-tw",
-    "owner": "iamvista",
-    "full_name": "iamvista/awesome-academic-map-tw",
-    "html_url": "https://github.com/iamvista/awesome-academic-map-tw",
-    "desc": "臺灣學術研究資源地圖：給研究生與研究者的十站研究路線，每站整理可用的 AI 工具與使用界線（繁中／简中／English／日本語）",
-    "language": "JavaScript",
-    "stars": 109,
-    "created_at": "2026-12-03",
-    "reason": "近 7 天新建 · 109星标"
+    "name": "AI-Engineering-Lab",
+    "owner": "QuarkLocksmithDetect",
+    "full_name": "QuarkLocksmithDetect/AI-Engineering-Lab",
+    "html_url": "https://github.com/QuarkLocksmithDetect/AI-Engineering-Lab",
+    "desc": "AI工程实验室收集了关于大语言模型、检索增强生成（RAG）以及实际应用AI智能体的教程和示例项目。",
+    "language": null,
+    "stars": 121,
+    "created_at": "2026-12-09",
+    "reason": "近 7 天新建 · 121星标"
    },
    {
-    "name": "QuireAi",
-    "owner": "jwuthri-cloud",
-    "full_name": "jwuthri-cloud/QuireAi",
-    "html_url": "https://github.com/jwuthri-cloud/QuireAi",
-    "desc": "一款 Jupyter 的 AI 原生 Notebook IDE。Claude、Codex 或 opencode 可读取你的实时内核状态，编辑并运行单元格，并行尝试多种方法。同时支持步进调试器、变量资源管理器、带差异对比的 Git、终端、富输出、小部件、查找替换以及导出功能。本地运行，纯 .ipynb 格式。",
+    "name": "GPT-Crawler-Site-Knowledge",
+    "owner": "PolygonSwordsmanKink",
+    "full_name": "PolygonSwordsmanKink/GPT-Crawler-Site-Knowledge",
+    "html_url": "https://github.com/PolygonSwordsmanKink/GPT-Crawler-Site-Knowledge",
+    "desc": "GPT 爬虫可将网站文本收集为知识文件，并上传至自定义 GPT 或助手。",
+    "language": null,
+    "stars": 117,
+    "created_at": "2026-12-09",
+    "reason": "近 7 天新建 · 117星标"
+   },
+   {
+    "name": "TanStack-AI-SDK",
+    "owner": "Manevoappraise",
+    "full_name": "Manevoappraise/TanStack-AI-SDK",
+    "html_url": "https://github.com/Manevoappraise/TanStack-AI-SDK",
+    "desc": "TanStack AI 是一个类型安全的 TypeScript SDK，用于构建与提供商无关的流式聊天、智能体和多模态应用。",
+    "language": null,
+    "stars": 116,
+    "created_at": "2026-12-09",
+    "reason": "近 7 天新建 · 116星标"
+   },
+   {
+    "name": "TanStack-AI-Toolkit",
+    "owner": "MayorBurst81",
+    "full_name": "MayorBurst81/TanStack-AI-Toolkit",
+    "html_url": "https://github.com/MayorBurst81/TanStack-AI-Toolkit",
+    "desc": "TanStack AI 帮助 TypeScript 开发人员构建跨 AI 提供商的流式聊天、类型化工具、智能体和多模态体验。",
+    "language": null,
+    "stars": 116,
+    "created_at": "2026-12-09",
+    "reason": "近 7 天新建 · 116星标"
+   },
+   {
+    "name": "AI-Engineering-Workshop",
+    "owner": "raingracklegive",
+    "full_name": "raingracklegive/AI-Engineering-Workshop",
+    "html_url": "https://github.com/raingracklegive/AI-Engineering-Workshop",
+    "desc": "AI工程工作坊汇集了涵盖大语言模型（LLMs）、检索增强生成（RAG）、MCP以及AI智能体的实操教程和项目。",
+    "language": null,
+    "stars": 116,
+    "created_at": "2026-12-09",
+    "reason": "近 7 天新建 · 116星标"
+   },
+   {
+    "name": "GPT-Crawler-Knowledge",
+    "owner": "PentagonHunterSpike",
+    "full_name": "PentagonHunterSpike/GPT-Crawler-Knowledge",
+    "html_url": "https://github.com/PentagonHunterSpike/GPT-Crawler-Knowledge",
+    "desc": "GPT爬虫将来自一个或多个URL的网站内容转换为知识文件，用于自定义GPT和助手。",
+    "language": null,
+    "stars": 116,
+    "created_at": "2026-12-09",
+    "reason": "近 7 天新建 · 116星标"
+   },
+   {
+    "name": "WorldAAKit",
+    "owner": "MassLab-SII",
+    "full_name": "MassLab-SII/WorldAAKit",
+    "html_url": "https://github.com/MassLab-SII/WorldAAKit",
+    "desc": "WorldAA 面向世界模型的统一评估工具包，涵盖视觉理解、视频生成、交互式世界响应以及机器人控制。",
     "language": "Python",
-    "stars": 92,
-    "created_at": "2026-12-03",
-    "reason": "近 7 天新建 · 92星标"
+    "stars": 111,
+    "created_at": "2026-12-08",
+    "reason": "近 7 天新建 · 111星标"
+   },
+   {
+    "name": "noda",
+    "owner": "woodti",
+    "full_name": "woodti/noda",
+    "html_url": "https://github.com/woodti/noda",
+    "desc": "诺达画板 (Noda) — 纯 Swift 原生 macOS 无限白板与架构画图工具，手绘/架构双风格、思维导图、表格与 AI Skills | Pure Swift native macOS whiteboard & diagramming app (Excalidraw × Draw.io, local-first & AI-native).",
+    "language": "Swift",
+    "stars": 81,
+    "created_at": "2026-12-06",
+    "reason": "近 7 天新建 · 81星标"
    },
    {
     "name": "unsloth-windows-local-ai-dalelor",
@@ -582,15 +637,59 @@
     "reason": "近 7 天新建 · 80星标"
    },
    {
-    "name": "9routerx-vscode",
-    "owner": "yanstd888",
-    "full_name": "yanstd888/9routerx-vscode",
-    "html_url": "https://github.com/yanstd888/9routerx-vscode",
-    "desc": "9RouterX VS Code 扩展 – 模型选择器、状态栏、仪表板链接",
-    "language": "TypeScript",
-    "stars": 51,
-    "created_at": "2026-12-05",
-    "reason": "近 7 天新建 · 51星标"
+    "name": "coregold-usdt-vcc-mission-rock-ai-summit-visa-hq-stablecoin-payment-rails-guide",
+    "owner": "tumutuk979-cpu",
+    "full_name": "tumutuk979-cpu/coregold-usdt-vcc-mission-rock-ai-summit-visa-hq-stablecoin-payment-rails-guide",
+    "html_url": "https://github.com/tumutuk979-cpu/coregold-usdt-vcc-mission-rock-ai-summit-visa-hq-stablecoin-payment-rails-guide",
+    "desc": "2026年12月4日，AI应用联盟在维萨全球总部举行Mission Rock AI峰会——探索CoreGold如何桥接链上USDT（TRC20）与美国发行的Visa和Mastercard虚拟卡，以赋能现代商务。",
+    "language": null,
+    "stars": 70,
+    "created_at": "2026-12-07",
+    "reason": "近 7 天新建 · 70星标"
+   },
+   {
+    "name": "coregold-usdt-vcc-global-ai-ad-transparency-cross-border-media-buying-guide",
+    "owner": "edayeqeyex65-cloud",
+    "full_name": "edayeqeyex65-cloud/coregold-usdt-vcc-global-ai-ad-transparency-cross-border-media-buying-guide",
+    "html_url": "https://github.com/edayeqeyex65-cloud/coregold-usdt-vcc-global-ai-ad-transparency-cross-border-media-buying-guide",
+    "desc": "2026年12月3日至4日，随着欧盟和北美监管机构加强对AI生成广告的监管，跨境媒体采购方通过隔离的、由美国CoreGold发行的虚拟卡来保障广告账户的持续运行。",
+    "language": null,
+    "stars": 68,
+    "created_at": "2026-12-07",
+    "reason": "近 7 天新建 · 68星标"
+   },
+   {
+    "name": "coregold-usdt-vcc-akur8-gbm-actuarial-fintech-modeling-saas-billing-guide",
+    "owner": "sajib941go-rgb",
+    "full_name": "sajib941go-rgb/coregold-usdt-vcc-akur8-gbm-actuarial-fintech-modeling-saas-billing-guide",
+    "html_url": "https://github.com/sajib941go-rgb/coregold-usdt-vcc-akur8-gbm-actuarial-fintech-modeling-saas-billing-guide",
+    "desc": "2026年12月4日，AI定价平台Akur8将梯度提升机（GBM）整合至精算工作流程中——查看定量分析师、金融科技开发者及数据团队如何通过CoreGold管理云计算与分析类SaaS服务。",
+    "language": null,
+    "stars": 68,
+    "created_at": "2026-12-07",
+    "reason": "近 7 天新建 · 68星标"
+   },
+   {
+    "name": "coregold-usdt-vcc-sky-net-genisys-ai-legacy-modernization-agency-billing-guide",
+    "owner": "gemmapatrick0694-netizen",
+    "full_name": "gemmapatrick0694-netizen/coregold-usdt-vcc-sky-net-genisys-ai-legacy-modernization-agency-billing-guide",
+    "html_url": "https://github.com/gemmapatrick0694-netizen/coregold-usdt-vcc-sky-net-genisys-ai-legacy-modernization-agency-billing-guide",
+    "desc": "由a16z和ANRI支持的东京初创公司Sky Net于2026年12月4日推出Genisys，旨在数天内现代化改造遗留企业系统——查看敏捷开发机构和独立顾问如何使用CoreGold为客户工具预算进行隔离。",
+    "language": null,
+    "stars": 67,
+    "created_at": "2026-12-07",
+    "reason": "近 7 天新建 · 67星标"
+   },
+   {
+    "name": "coregold-usdt-vcc-columbia-journalism-sulzberger-media-ai-creator-billing-guide",
+    "owner": "KenjiIra5580",
+    "full_name": "KenjiIra5580/coregold-usdt-vcc-columbia-journalism-sulzberger-media-ai-creator-billing-guide",
+    "html_url": "https://github.com/KenjiIra5580/coregold-usdt-vcc-columbia-journalism-sulzberger-media-ai-creator-billing-guide",
+    "desc": "2026 年 12 月 6 日，来自《纽约时报》《福布斯》等 9 国的 32 位媒体高管入选哥伦比亚大学新闻学院 AI 创新项目——深度解析全球内容创作者、自媒体矩阵与海外运营团队如何用 CoreGold 虚拟卡 管好全栈 AI 创作工具与推广预算。",
+    "language": null,
+    "stars": 66,
+    "created_at": "2026-12-07",
+    "reason": "近 7 天新建 · 66星标"
    }
   ],
   "downloads": [
@@ -601,9 +700,9 @@
     "html_url": "https://github.com/ollama/ollama",
     "desc": "本地一键运行 DeepSeek、Qwen、Gemma 等大模型。",
     "language": "Go",
-    "stars": 189706,
+    "stars": 189946,
     "created_at": "2023-06-26",
-    "downloads": 257518614,
+    "downloads": 258665654,
     "reason": "累计下载 2.6亿次"
    },
    {
@@ -613,10 +712,10 @@
     "html_url": "https://github.com/pingdotgg/t3code",
     "desc": "从任何电脑或手机控制 Claude Code、Codex 及其他工具的最佳方式",
     "language": "TypeScript",
-    "stars": 94146,
+    "stars": 96706,
     "created_at": "2026-02-08",
-    "downloads": 69970467,
-    "reason": "累计下载 6997.0万次"
+    "downloads": 70938797,
+    "reason": "累计下载 7093.9万次"
    },
    {
     "name": "ComfyUI",
@@ -625,10 +724,10 @@
     "html_url": "https://github.com/Comfy-Org/ComfyUI",
     "desc": "功能强大的模块化扩散模型 GUI 与后端。",
     "language": "Python",
-    "stars": 150617,
+    "stars": 150898,
     "created_at": "2023-01-17",
-    "downloads": 11980957,
-    "reason": "累计下载 1198.1万次"
+    "downloads": 12075810,
+    "reason": "累计下载 1207.6万次"
    },
    {
     "name": "unsloth",
@@ -637,10 +736,10 @@
     "html_url": "https://github.com/unslothai/unsloth",
     "desc": "用于运行和训练 LLM 和扩散模型的本地 UI，包括 Qwen3.8、Kimi K3、MiniMax-H3、Gemma 4、DeepSeek-V4、FLUX 等。",
     "language": "Python",
-    "stars": 82687,
+    "stars": 83299,
     "created_at": "2023-11-29",
-    "downloads": 8378052,
-    "reason": "累计下载 837.8万次"
+    "downloads": 8671800,
+    "reason": "累计下载 867.2万次"
    },
    {
     "name": "impeccable",
@@ -649,10 +748,10 @@
     "html_url": "https://github.com/pbakaus/impeccable",
     "desc": "使您的 AI 线束在设计上更加出色的设计语言。",
     "language": "Rust",
-    "stars": 124350,
+    "stars": 125328,
     "created_at": "2025-11-16",
-    "downloads": 7195726,
-    "reason": "累计下载 719.6万次"
+    "downloads": 7460101,
+    "reason": "累计下载 746.0万次"
    },
    {
     "name": "rtk",
@@ -661,10 +760,10 @@
     "html_url": "https://github.com/rtk-ai/rtk",
     "desc": "CLI 代理可将常见开发命令的 LLM 令牌消耗减少 60-90%。单个 Rust 二进制文件，零依赖",
     "language": "Rust",
-    "stars": 89257,
+    "stars": 89538,
     "created_at": "2026-01-22",
-    "downloads": 6667994,
-    "reason": "累计下载 666.8万次"
+    "downloads": 6779821,
+    "reason": "累计下载 678.0万次"
    },
    {
     "name": "stable-diffusion-webui",
@@ -673,10 +772,10 @@
     "html_url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
     "desc": "Stable Diffusion 的网页版图形界面。",
     "language": "Python",
-    "stars": 165424,
+    "stars": 165426,
     "created_at": "2022-08-22",
-    "downloads": 6006448,
-    "reason": "累计下载 600.6万次"
+    "downloads": 6011894,
+    "reason": "累计下载 601.2万次"
    },
    {
     "name": "vllm",
@@ -685,10 +784,10 @@
     "html_url": "https://github.com/vllm-project/vllm",
     "desc": "适用于法学硕士的高吞吐量和内存高效推理和服务引擎",
     "language": "Python",
-    "stars": 98551,
+    "stars": 98666,
     "created_at": "2023-02-09",
-    "downloads": 5897582,
-    "reason": "累计下载 589.8万次"
+    "downloads": 5976607,
+    "reason": "累计下载 597.7万次"
    },
    {
     "name": "opencv",
@@ -697,10 +796,10 @@
     "html_url": "https://github.com/opencv/opencv",
     "desc": "开源计算机视觉库",
     "language": "C++",
-    "stars": 91931,
+    "stars": 91986,
     "created_at": "2012-07-19",
-    "downloads": 5067851,
-    "reason": "累计下载 506.8万次"
+    "downloads": 5075881,
+    "reason": "累计下载 507.6万次"
    },
    {
     "name": "VoiceStudio",
@@ -709,10 +808,10 @@
     "html_url": "https://github.com/debpalash/VoiceStudio",
     "desc": "VoiceStudio 是 ElevenLabs 的开源、完全本地化替代方案 — 提供 646 种语言的语音克隆、语音设计、视频配音、听写、转录和有声读物创建。",
     "language": "Python",
-    "stars": 124967,
+    "stars": 125988,
     "created_at": "2026-04-09",
-    "downloads": 4737306,
-    "reason": "累计下载 473.7万次"
+    "downloads": 4899727,
+    "reason": "累计下载 490.0万次"
    },
    {
     "name": "openclaw",
@@ -721,10 +820,10 @@
     "html_url": "https://github.com/openclaw/openclaw",
     "desc": "开源 AI 个人助手，跨任意操作系统与平台运行。",
     "language": "TypeScript",
-    "stars": 395912,
+    "stars": 396011,
     "created_at": "2025-11-24",
-    "downloads": 3034175,
-    "reason": "累计下载 303.4万次"
+    "downloads": 3063440,
+    "reason": "累计下载 306.3万次"
    },
    {
     "name": "caveman",
@@ -733,10 +832,10 @@
     "html_url": "https://github.com/JuliusBrussee/caveman",
     "desc": "🪨 当很少的令牌可以完成戏法时，为什么要使用大量的令牌 — 克劳德代码技能，通过像穴居人一样说话来减少 65% 的令牌",
     "language": "Go",
-    "stars": 125743,
+    "stars": 126174,
     "created_at": "2026-04-04",
-    "downloads": 1364260,
-    "reason": "累计下载 136.4万次"
+    "downloads": 1399019,
+    "reason": "累计下载 139.9万次"
    },
    {
     "name": "spec-kit",
@@ -745,9 +844,9 @@
     "html_url": "https://github.com/github/spec-kit",
     "desc": "帮助你入门「规格驱动开发」的工具集。",
     "language": "Python",
-    "stars": 154703,
+    "stars": 155111,
     "created_at": "2025-08-21",
-    "downloads": 959048,
+    "downloads": 959057,
     "reason": "累计下载 95.9万次"
    },
    {
@@ -757,10 +856,10 @@
     "html_url": "https://github.com/pytorch/pytorch",
     "desc": "Python 中的张量和动态神经网络，具有强大的 GPU 加速功能",
     "language": "Python",
-    "stars": 106069,
+    "stars": 106000,
     "created_at": "2016-08-13",
-    "downloads": 364461,
-    "reason": "累计下载 36.4万次"
+    "downloads": 365108,
+    "reason": "累计下载 36.5万次"
    },
    {
     "name": "worldmonitor",
@@ -769,10 +868,10 @@
     "html_url": "https://github.com/koala73/worldmonitor",
     "desc": "实时全球情报仪表板。在统一的态势感知界面中进行人工智能驱动的新闻聚合、地缘政治监控和基础设施跟踪",
     "language": "TypeScript",
-    "stars": 91728,
+    "stars": 92766,
     "created_at": "2026-01-08",
-    "downloads": 291603,
-    "reason": "累计下载 29.2万次"
+    "downloads": 293013,
+    "reason": "累计下载 29.3万次"
    },
    {
     "name": "dsh-our-free-model",
@@ -781,10 +880,10 @@
     "html_url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
     "desc": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
     "language": "JavaScript",
-    "stars": 96326,
+    "stars": 97201,
     "created_at": "2026-09-24",
-    "downloads": 234471,
-    "reason": "累计下载 23.4万次"
+    "downloads": 247483,
+    "reason": "累计下载 24.7万次"
    },
    {
     "name": "MoneyPrinterTurbo",
@@ -793,10 +892,10 @@
     "html_url": "https://github.com/harry0703/MoneyPrinterTurbo",
     "desc": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
     "language": "Python",
-    "stars": 148501,
+    "stars": 148806,
     "created_at": "2024-03-11",
-    "downloads": 210798,
-    "reason": "累计下载 21.1万次"
+    "downloads": 213590,
+    "reason": "累计下载 21.4万次"
    },
    {
     "name": "gemini-cli",
@@ -805,10 +904,10 @@
     "html_url": "https://github.com/google-gemini/gemini-cli",
     "desc": "一款开源 AI 代理，可将 Gemini 的强大功能直接带入您的终端。",
     "language": "TypeScript",
-    "stars": 109814,
+    "stars": 109908,
     "created_at": "2025-04-17",
-    "downloads": 181618,
-    "reason": "累计下载 18.2万次"
+    "downloads": 185401,
+    "reason": "累计下载 18.5万次"
    },
    {
     "name": "ECC",
@@ -817,10 +916,10 @@
     "html_url": "https://github.com/affaan-m/ECC",
     "desc": "Agent 性能优化系统，整合技能、记忆、安全与代码研究。",
     "language": "JavaScript",
-    "stars": 319872,
+    "stars": 321200,
     "created_at": "2026-01-18",
-    "downloads": 114004,
-    "reason": "累计下载 11.4万次"
+    "downloads": 115069,
+    "reason": "累计下载 11.5万次"
    },
    {
     "name": "ai-engineering-from-scratch",
@@ -829,10 +928,10 @@
     "html_url": "https://github.com/rohitg00/ai-engineering-from-scratch",
     "desc": "从零学习 AI 工程：学、造、交付。",
     "language": "Python",
-    "stars": 82751,
+    "stars": 83038,
     "created_at": "2026-03-18",
-    "downloads": 97943,
-    "reason": "累计下载 9.8万次"
+    "downloads": 99280,
+    "reason": "累计下载 9.9万次"
    }
   ]
  }

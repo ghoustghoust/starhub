@@ -199,5 +199,8 @@
  "storyAura/Penna": "assistant",
  "yuan278501381/Tools3000": "video",
  "google-gemini/demolab": "tools",
- "microsoft/FreeHand": "coding"
+ "microsoft/FreeHand": "coding",
+ "google-labs-code/design.md": "coding",
+ "xikhar/playbanana3": "tools",
+ "Misakago/langcore-live2d-studio": "video"
 }

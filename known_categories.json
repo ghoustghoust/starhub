@@ -26,7 +26,6 @@
  "seasnakes/gloria-prompt-archive": "prompt",
  "1314521gjy/ComfyUI-Local-Infinite-Canvas": "image",
  "linshenkx/prompt-optimizer": "prompt",
- "openfilm/openfilm": "video",
  "pjpv/zcode-switch": "assistant",
  "cyber-xiaoya/cyber-xiaoya-live": "video",
  "duixcom/Duix-Avatar": "video",
@@ -128,7 +127,6 @@
  "PDFMathTranslate-next/PDFMathTranslate-next": "tools",
  "Haleclipse/CCometixLine": "tools",
  "ztx888/HaloWebUI": "tools",
- "VoltAgent/awesome-agent-skills": "agent",
  "antfu/skills": "agent",
  "composio-community/skills": "agent",
  "muratcankoylan/Agent-Skills-for-Context-Engineering": "agent",
@@ -202,5 +200,6 @@
  "microsoft/FreeHand": "coding",
  "google-labs-code/design.md": "coding",
  "xikhar/playbanana3": "tools",
- "Misakago/langcore-live2d-studio": "video"
+ "Misakago/langcore-live2d-studio": "video",
+ "VoltAgent/claude-code-skills": "agent"
 }

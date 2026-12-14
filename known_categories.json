@@ -201,5 +201,7 @@
  "google-labs-code/design.md": "coding",
  "xikhar/playbanana3": "tools",
  "Misakago/langcore-live2d-studio": "video",
- "VoltAgent/claude-code-skills": "agent"
+ "VoltAgent/claude-code-skills": "agent",
+ "MoyerZhang-Claude/link-downloader": "download",
+ "Raymond-Hear/dankoe-essays-zh": "tools"
 }

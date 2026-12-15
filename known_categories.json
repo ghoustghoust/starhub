@@ -203,5 +203,6 @@
  "Misakago/langcore-live2d-studio": "video",
  "VoltAgent/claude-code-skills": "agent",
  "MoyerZhang-Claude/link-downloader": "download",
- "Raymond-Hear/dankoe-essays-zh": "tools"
+ "Raymond-Hear/dankoe-essays-zh": "tools",
+ "openfilm/openfilm": "video"
 }

@@ -204,5 +204,6 @@
  "VoltAgent/claude-code-skills": "agent",
  "MoyerZhang-Claude/link-downloader": "download",
  "Raymond-Hear/dankoe-essays-zh": "tools",
- "openfilm/openfilm": "video"
+ "openfilm/openfilm": "video",
+ "1314521gjy/engine-tuning-kit": "tools"
 }

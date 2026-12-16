@@ -1,10 +1,10 @@
 {
  "schema_version": 2,
- "last_success_at": "2026-12-15T20:11:14.997744Z",
+ "last_success_at": "2026-12-16T12:14:28.973770Z",
  "sources": {
   "github": {
    "status": "ok",
-   "item_count": 206
+   "item_count": 207
   },
   "ai_daily": {
    "status": "unknown"

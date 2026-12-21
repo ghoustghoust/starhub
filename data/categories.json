@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "updated_at": "2026-12-20T06:02:55.424019Z",
+ "updated_at": "2026-12-21T07:04:04.177881Z",
  "map": {
   "lijigang/ljg-skills": "agent",
   "Minireel/HGhub": "video",
@@ -163,7 +163,6 @@
   "handsomestWei/patent-disclosure-skill": "business",
   "Fokkyp/SoftwareCopyright-Skill": "business",
   "tinyhumansai/openhuman": "assistant",
-  "Lynpoint/CyberVerse": "video",
   "NanmiCoder/cc-haha": "coding",
   "jiellll1219/OpenDoctoratePy-EX-Public": "tools",
   "yaobiao131/downkyicore": "download",
@@ -208,7 +207,10 @@
   "MoyerZhang-Claude/link-downloader": "download",
   "Raymond-Hear/dankoe-essays-zh": "tools",
   "openfilm/openfilm": "video",
-  "1314521gjy/engine-tuning-kit": "tools"
+  "1314521gjy/engine-tuning-kit": "tools",
+  "komako-workshop/stringers": "video",
+  "KettuAI/Kettu": "coding",
+  "dsd2077/CyberVerse": "video"
  },
  "labels": {
   "agent": "AI Agent & Skills",

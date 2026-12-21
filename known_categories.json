@@ -160,7 +160,6 @@
  "handsomestWei/patent-disclosure-skill": "business",
  "Fokkyp/SoftwareCopyright-Skill": "business",
  "tinyhumansai/openhuman": "assistant",
- "Lynpoint/CyberVerse": "video",
  "NanmiCoder/cc-haha": "coding",
  "jiellll1219/OpenDoctoratePy-EX-Public": "tools",
  "yaobiao131/downkyicore": "download",
@@ -205,5 +204,8 @@
  "MoyerZhang-Claude/link-downloader": "download",
  "Raymond-Hear/dankoe-essays-zh": "tools",
  "openfilm/openfilm": "video",
- "1314521gjy/engine-tuning-kit": "tools"
+ "1314521gjy/engine-tuning-kit": "tools",
+ "komako-workshop/stringers": "video",
+ "KettuAI/Kettu": "coding",
+ "dsd2077/CyberVerse": "video"
 }

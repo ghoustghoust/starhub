@@ -859,5 +859,7 @@
  "vunokfertoas/ai-stocks": "AI股票排名工具：开源Python命令行工具，基于附带快照CSV数据中的可解释因子评分，对英伟达（NVIDIA）、AMD、博通（Broadcom）、微软（Microsoft）、Meta及其他AI概念股在增长、动量和估值方面进行打分排名。",
  "chuongmep/bim-skills": "将整个BIM团队的经验转化为AI智能体的技能。免费且开源。",
  "chen-luckymax/ClassMate": "ClassMate 课伴 — local-first AI study companion with a desktop pet, web classroom, grounded video notes, review queue and focus tracking.",
- "OskarGroth/ZeroKit": "Agentic时代下Apple平台直接Metal UI的探索"
+ "OskarGroth/ZeroKit": "Agentic时代下Apple平台直接Metal UI的探索",
+ "walidboulanouar/freefall": "OpenAI Skydive 的第一开源替代方案。开口即操控，专为 macOS 打造的语音 + 屏幕智能体，兼容任意模型。",
+ "NitpickCode/Nitpick": "免费且开源的人工智能代码审查工具，能够捕获真实漏洞和安全隐患，绝不挑剔。"
 }

@@ -863,5 +863,16 @@
  "walidboulanouar/freefall": "OpenAI Skydive 的第一开源替代方案。开口即操控，专为 macOS 打造的语音 + 屏幕智能体，兼容任意模型。",
  "NitpickCode/Nitpick": "免费且开源的人工智能代码审查工具，能够捕获真实漏洞和安全隐患，绝不挑剔。",
  "OpenSourceAds/developer-spotlight": "AI 评判你的 GitHub 个人资料时，关注的都是那些原本无人觉得值得评判的细节。每天都有新的评判类别。只需提交一个小型拉取请求即可添加自己。",
- "kyronelabs/kyrone": "AI 模型的试金石：验证 AI API 背后的模型是否与你付费订购的模型一致。结果将记录在 Robinhood Chain 上。"
+ "kyronelabs/kyrone": "AI 模型的试金石：验证 AI API 背后的模型是否与你付费订购的模型一致。结果将记录在 Robinhood Chain 上。",
+ "hawerjamon/ai-character": "使用 AI 角色命令行工具设计一个 AI 角色卡（包含名称、特征、语气和场景），并导出角色扮演提示词。尝试实时卡片预览、验证器和 JSON 导出功能。",
+ "zaserbinomk/image-generation": "选择一个扩散模型，通过 Image Generation CLI 调整步数/CFG/种子预设，并导出一张可复现的图像生成参数卡——实时参数实验室。",
+ "vunokfertoas/desktop-app": "通过桌面应用 CLI，将任意网站转换为轻量级桌面应用配置——包括窗口大小、系统托盘、快捷键及构建命令。试用实时窗口配置器。",
+ "joranemla/codex": "检查 Codex 技能，根据捆绑的 CSV 文件创建清单并进行评分，并使用 Codex CLI 生成任务测试框架模板。试试实时的技能表和框架构建器。",
+ "bharinosha/ai-image": "通过 AI 图像命令行工具打造更精准的 AI 图像提示词：提供宽高比预设（1:1、16:9、4:5、9:16），内置提示词结构校验器，并支持导出提示词包。立即试用实时构建器。",
+ "khang99kl/ai-video": "将任一主题转换为 AI 视频分镜头脚本、场景提示词及可导出的故事板 CSV，使用这款纯 Python CLI。无需 API 密钥——立即体验实时故事板时间线。",
+ "yyexee/ai-agents": "比较 AI 智能体框架的自主性、工具、内存和成本，并为您的任务选择合适的技术栈。基于 AI 智能体捆绑的 CSV 快照构建实时排名表。",
+ "biomklfasery/mcp": "浏览捆绑 CSV 中的 MCP 服务器目录，对条目进行评分，并使用 MCP CLI 生成适用于 Claude 桌面版、Cursor、VS Code 和 Cline 的客户端配置片段。",
+ "binkljinokef/claude-code": "为 Claude Code 生成 CLAUDE.md 文件、审计其技能并导出钩子配置文件，全部通过一个 CLI 工具完成。试试实时的 CLAUDE.md 构建器、技能审计检查表和钩子生成器。",
+ "casoukmilert/downloader": "使用此下载工具包从 URL 规划下载并设定格式与文件名，自动净化文件名，并生成 yt-dlp 风格的命令——配备实时队列规划器与引擎统计数据。",
+ "zeeekh35k/sms": "扫描短信收件箱导出文件：提取一次性密码（OTP），使用关键词规则评估垃圾短信，并根据 CSV 文件生成转发规则。尝试实时的前后对比短信收件箱模拟器。"
 }

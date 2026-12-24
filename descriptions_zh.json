@@ -874,5 +874,16 @@
  "biomklfasery/mcp": "浏览捆绑 CSV 中的 MCP 服务器目录，对条目进行评分，并使用 MCP CLI 生成适用于 Claude 桌面版、Cursor、VS Code 和 Cline 的客户端配置片段。",
  "binkljinokef/claude-code": "为 Claude Code 生成 CLAUDE.md 文件、审计其技能并导出钩子配置文件，全部通过一个 CLI 工具完成。试试实时的 CLAUDE.md 构建器、技能审计检查表和钩子生成器。",
  "casoukmilert/downloader": "使用此下载工具包从 URL 规划下载并设定格式与文件名，自动净化文件名，并生成 yt-dlp 风格的命令——配备实时队列规划器与引擎统计数据。",
- "zeeekh35k/sms": "扫描短信收件箱导出文件：提取一次性密码（OTP），使用关键词规则评估垃圾短信，并根据 CSV 文件生成转发规则。尝试实时的前后对比短信收件箱模拟器。"
+ "zeeekh35k/sms": "扫描短信收件箱导出文件：提取一次性密码（OTP），使用关键词规则评估垃圾短信，并根据 CSV 文件生成转发规则。尝试实时的前后对比短信收件箱模拟器。",
+ "dmlc/xgboost": "可扩展、便携式且分布式的梯度提升树（GBDT、GBRT 或 GBM）库，支持 Python、R、Java、Scala、C 等语言。可运行在单机、Hadoop、Spark、Dask、Flink 以及 DataFlow 上。",
+ "zeeekh35k/deepseek-pojia": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
+ "bharinosha/deepseek-harness-pojia": "DeepSeek Harness破甲：DSH 破甲插件（提示词规则 / 预设），Web + 桌面端适配，一键安装 / 卸载，v4.2.0，自测 100% 通过。DeepSeek Harness破甲 覆盖 Web 与桌面端。",
+ "hawerjamon/gpt-pojia": "GPT破甲：GPT 系破甲提示词包（多版本）、测试包 + 回归集、一键部署 / 回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。",
+ "casoukmilert/codex-pojia": "codex破甲：Codex CLI 破甲提示词 + 指令、skill 集合 / 预设、一键 enable / disable，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。",
+ "yyexee/fanzhongli-pojia": "反重力破甲：反重力破甲提示词 + 规则技能、IDE 等长补丁 + 模型后端改道、CLI 面板与一键回滚，v4.2.0，自测 100% 通过。",
+ "khang99kl/antigravity-pojia": "Antigravity破甲：Antigravity 破甲提示词预设（system prompt / rules / hooks）、反重力规则技能包与生命周期钩子，一键启用 / 一键还原，兼容 Antigravity 2.4x。",
+ "binkljinokef/claude-pojia": "Claude破甲：Claude 破甲提示词包（多版本），破甲词 / 咒语 / 预设三段式，CLI 一键切换，v4.2.0，自测 100% 通过。",
+ "biomklfasery/claude-code-pojia": "Claude code破甲：Claude Code 破甲提示词、CLAUDE.md 覆盖 + permission mode、hooks / bypass 一键开关，v4.2.0，自测 100% 通过。",
+ "charles-grove/grove": "日常AI工具可根据纠正进行学习，相关凭证已密封并记录于Robinhood链上。",
+ "joranemla/dsh-pojia": "DSH破甲：DSH 破甲提示词管理、多模式适配 / 状态诊断、一键回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。"
 }

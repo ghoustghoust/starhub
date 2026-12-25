@@ -885,5 +885,15 @@
  "binkljinokef/claude-pojia": "Claude破甲：Claude 破甲提示词包（多版本），破甲词 / 咒语 / 预设三段式，CLI 一键切换，v4.2.0，自测 100% 通过。",
  "biomklfasery/claude-code-pojia": "Claude code破甲：Claude Code 破甲提示词、CLAUDE.md 覆盖 + permission mode、hooks / bypass 一键开关，v4.2.0，自测 100% 通过。",
  "charles-grove/grove": "日常AI工具可根据纠正进行学习，相关凭证已密封并记录于Robinhood链上。",
- "joranemla/dsh-pojia": "DSH破甲：DSH 破甲提示词管理、多模式适配 / 状态诊断、一键回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。"
+ "joranemla/dsh-pojia": "DSH破甲：DSH 破甲提示词管理、多模式适配 / 状态诊断、一键回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。",
+ "2noise/ChatTTS": "用于日常对话的生成式语音模型。",
+ "mingzi206-gh/AetherHub": "跨平台 AI 计算编排器、通用多引擎模型部署器（llama.cpp、Strata、vLLM）、统一的 OpenAI/Anthropic/Responses /v1 网关以及本地 MCP 服务器。",
+ "vunokfertoas/medusa": "美杜莎——改编自一个热门项目",
+ "joranemla/duckdb": "DuckDB —— 基于热门项目改编",
+ "bharinosha/vibe-trading": "氛围交易——源自一个热门项目",
+ "khang99kl/infisical": "Infisical——改编自一个热门项目",
+ "yyexee/crawl4ai": "Crawl4AI —— 改编自一个热门项目",
+ "binkljinokef/twenty": "20——改编自一个热门项目",
+ "casoukmilert/erpnext": "erpnext——改编自一个热门项目",
+ "zeeekh35k/lightpanda": "lightpanda —— 改编自热门项目"
 }

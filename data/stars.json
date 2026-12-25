@@ -1,14 +1,47 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-24T07:15:54.784297Z",
+ "generated_at": "2026-12-25T07:35:22.051923Z",
  "items": [
+  {
+   "id": "thtbee/nectarlink",
+   "full_name": "thtbee/nectarlink",
+   "html_url": "https://github.com/thtbee/nectarlink",
+   "description": "Your Android phone and your PC, working as one. Windows, Mac and Linux. Local-first, end-to-end encrypted, no account.",
+   "language": "Rust",
+   "stars": 10813,
+   "forks": 838,
+   "license": "GPL-3.0",
+   "topics": [
+    "android",
+    "jetpack-compose",
+    "kde-connect-features",
+    "kotlin",
+    "linux",
+    "localsend",
+    "macos",
+    "phone-link",
+    "qt",
+    "rust",
+    "windows"
+   ],
+   "pushed_at": "2026-12-24",
+   "starred_at": "2026-12-25T03:21:15Z",
+   "category": "tools",
+   "category_label": "效率工具",
+   "note": "",
+   "health": {
+    "level": "green",
+    "stale": false
+   },
+   "updated_today": true
+  },
   {
    "id": "lokicorvus/crosspet",
    "full_name": "lokicorvus/crosspet",
    "html_url": "https://github.com/lokicorvus/crosspet",
    "description": "跨 AI 桌宠：跟着你用的 AI 换形象、跟着 AI 的工作状态做动作 · A desktop pet that turns into whichever AI you're using",
    "language": "JavaScript",
-   "stars": 863,
+   "stars": 875,
    "forks": 74,
    "license": "NOASSERTION",
    "topics": [
@@ -30,7 +63,7 @@
     "webview2",
     "windows"
    ],
-   "pushed_at": "2026-12-23",
+   "pushed_at": "2026-12-25",
    "starred_at": "2026-12-23T12:10:48Z",
    "category": "video",
    "category_label": "AI 视频创作",
@@ -39,7 +72,7 @@
     "level": "green",
     "stale": false
    },
-   "updated_today": false
+   "updated_today": true
   },
   {
    "id": "komako-workshop/stringers",
@@ -47,8 +80,8 @@
    "html_url": "https://github.com/komako-workshop/stringers",
    "description": "The open-source indie mobile app stack for AI agents: 300+ iOS UI styles, 100 60fps SwiftUI/Expo motions, 160 paywalls, 1,000 ASO storefronts, 814 video ads, preflight CLI & 520k-app MCP.",
    "language": "Python",
-   "stars": 2125,
-   "forks": 177,
+   "stars": 2209,
+   "forks": 181,
    "license": "MIT",
    "topics": [
     "agent-skills",
@@ -72,7 +105,7 @@
     "react-native",
     "swiftui"
    ],
-   "pushed_at": "2026-12-24",
+   "pushed_at": "2026-12-25",
    "starred_at": "2026-12-21T01:56:17Z",
    "category": "video",
    "category_label": "AI 视频创作",
@@ -89,8 +122,8 @@
    "html_url": "https://github.com/KettuAI/Kettu",
    "description": "Beauty is productivity. Claude Code, Codex, OpenCode, Pi and 40+ more coding agents, side by side in one window.",
    "language": "TypeScript",
-   "stars": 2046,
-   "forks": 160,
+   "stars": 2427,
+   "forks": 183,
    "license": "AGPL-3.0",
    "topics": [
     "agent-client-protocol",
@@ -111,7 +144,7 @@
     "productivity",
     "windows"
    ],
-   "pushed_at": "2026-12-24",
+   "pushed_at": "2026-12-25",
    "starred_at": "2026-12-20T08:19:41Z",
    "category": "coding",
    "category_label": "AI 编程 & 工具链",
@@ -128,8 +161,8 @@
    "html_url": "https://github.com/1314521gjy/engine-tuning-kit",
    "description": "面向任意 GPU 与推理引擎的调优知识库：调优总纲、内核快筛工装、投机解码、4-bit KV 量化、会话水合、显存分层，附 NInfer×Qwen4 4080S 九天完整案例",
    "language": "Python",
-   "stars": 275,
-   "forks": 49,
+   "stars": 281,
+   "forks": 51,
    "license": "Apache-2.0",
    "topics": [],
    "pushed_at": "2026-12-18",
@@ -149,8 +182,8 @@
    "html_url": "https://github.com/MoyerZhang-Claude/link-downloader",
    "description": "链接解析下载器：视频和网盘链接解析下载，电脑版 + 安卓版（Python / Go）",
    "language": "Python",
-   "stars": 2080,
-   "forks": 319,
+   "stars": 2132,
+   "forks": 323,
    "license": "GPL-3.0",
    "topics": [],
    "pushed_at": "2026-12-24",
@@ -198,8 +231,8 @@
    "html_url": "https://github.com/google-labs-code/design.md",
    "description": "A format specification for describing a visual identity to coding agents. DESIGN.md gives agents a persistent, structured understanding of a design system.",
    "language": "TypeScript",
-   "stars": 30213,
-   "forks": 2371,
+   "stars": 30245,
+   "forks": 2373,
    "license": "Apache-2.0",
    "topics": [],
    "pushed_at": "2026-12-10",
@@ -219,7 +252,7 @@
    "html_url": "https://github.com/xikhar/playbanana3",
    "description": "Turn a picture and its Nano Banana 3 maps (depth, normals, segments, layers) into an orbitable 3D scene",
    "language": "JavaScript",
-   "stars": 470,
+   "stars": 473,
    "forks": 49,
    "license": "MIT",
    "topics": [],
@@ -240,8 +273,8 @@
    "html_url": "https://github.com/Misakago/langcore-live2d-studio",
    "description": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
    "language": "TypeScript",
-   "stars": 3998,
-   "forks": 463,
+   "stars": 4044,
+   "forks": 470,
    "license": "AGPL-3.0",
    "topics": [
     "2d-animation",
@@ -263,7 +296,7 @@
     "webgl2",
     "zero-sdk"
    ],
-   "pushed_at": "2026-12-24",
+   "pushed_at": "2026-12-25",
    "starred_at": "2026-12-10T07:44:24Z",
    "category": "video",
    "category_label": "AI 视频创作",
@@ -280,11 +313,11 @@
    "html_url": "https://github.com/google-gemini/demolab",
    "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
    "language": "JavaScript",
-   "stars": 8792,
-   "forks": 562,
+   "stars": 9638,
+   "forks": 606,
    "license": "Apache-2.0",
    "topics": [],
-   "pushed_at": "2026-12-21",
+   "pushed_at": "2026-12-24",
    "starred_at": "2026-12-09T07:44:47Z",
    "category": "tools",
    "category_label": "效率工具",
@@ -301,8 +334,8 @@
    "html_url": "https://github.com/microsoft/FreeHand",
    "description": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
    "language": "Python",
-   "stars": 14449,
-   "forks": 1217,
+   "stars": 14579,
+   "forks": 1232,
    "license": "MIT",
    "topics": [
     "agent-harness",
@@ -313,7 +346,7 @@
     "llm-agents",
     "terminal-agent"
    ],
-   "pushed_at": "2026-12-24",
+   "pushed_at": "2026-12-25",
    "starred_at": "2026-12-09T02:19:23Z",
    "category": "coding",
    "category_label": "AI 编程 & 工具链",
@@ -330,8 +363,8 @@
    "html_url": "https://github.com/yuan278501381/Tools3000",
    "description": "Pure-native C++20/Rust all-in-one Windows suite (GPUI/Slint, 0 Electron/WebView2): instant NTFS & full-text search (+ MCP), clipboard, 50-lang offline OCR & translate, capture/pins/Studio, QuickLook, To Do, Workflows/Lua, SnapZones & <2 MB viewer.",
    "language": "C++",
-   "stars": 2126,
-   "forks": 152,
+   "stars": 2233,
+   "forks": 157,
    "license": "GPL-3.0",
    "topics": [
     "clipboard-manager",
@@ -355,7 +388,7 @@
     "windows",
     "windows-utilities"
    ],
-   "pushed_at": "2026-12-24",
+   "pushed_at": "2026-12-25",
    "starred_at": "2026-12-07T14:34:13Z",
    "category": "video",
    "category_label": "AI 视频创作",
@@ -372,7 +405,7 @@
    "html_url": "https://github.com/storyAura/Penna",
    "description": "Penna 羽毛笔 · Windows / Linux 桌面端的文生图提示词工作台",
    "language": "Dart",
-   "stars": 133,
+   "stars": 135,
    "forks": 8,
    "license": "MIT",
    "topics": [],
@@ -393,8 +426,8 @@
    "html_url": "https://github.com/VaneAi888/vane-gpt-image-skills",
    "description": "GPT Image 2.6 好玩又能用的开源玩法合集，持续更新",
    "language": "Python",
-   "stars": 2653,
-   "forks": 293,
+   "stars": 2679,
+   "forks": 296,
    "license": "MIT",
    "topics": [],
    "pushed_at": "2026-12-03",
@@ -414,8 +447,8 @@
    "html_url": "https://github.com/anefzaoui/misterdownloadmanager",
    "description": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux",
    "language": "Rust",
-   "stars": 26855,
-   "forks": 2202,
+   "stars": 27062,
+   "forks": 2220,
    "license": "GPL-3.0",
    "topics": [
     "bittorrent-client",
@@ -439,7 +472,7 @@
     "youtube-downloader",
     "yt-dlp"
    ],
-   "pushed_at": "2026-12-24",
+   "pushed_at": "2026-12-25",
    "starred_at": "2026-12-02T11:41:23Z",
    "category": "download",
    "category_label": "下载 & 爬虫",
@@ -456,8 +489,8 @@
    "html_url": "https://github.com/tidain/YunX-Desktop",
    "description": "YunX（云析）的官方 windows 桌面端",
    "language": "Kotlin",
-   "stars": 10453,
-   "forks": 766,
+   "stars": 10507,
+   "forks": 768,
    "license": "AGPL-3.0",
    "topics": [],
    "pushed_at": "2026-12-13",
@@ -477,7 +510,7 @@
    "html_url": "https://github.com/GladosAI/female-appearance-atlas",
    "description": "女性之美：女性角色外观图鉴，支持检索、外观卡收藏与 AI 提示词导出。",
    "language": "HTML",
-   "stars": 161,
+   "stars": 162,
    "forks": 30,
    "license": "MIT",
    "topics": [],
@@ -498,7 +531,7 @@
    "html_url": "https://github.com/T8mars/AI-Pose-Workbench-T8",
    "description": "",
    "language": "TypeScript",
-   "stars": 81,
+   "stars": 82,
    "forks": 23,
    "license": "NOASSERTION",
    "topics": [],
@@ -511,7 +544,7 @@
     "level": "yellow",
     "stale": false
    },
-   "updated_today": true
+   "updated_today": false
   },
   {
    "id": "Lee-xeo/Claude-Cage",
@@ -519,11 +552,11 @@
    "html_url": "https://github.com/Lee-xeo/Claude-Cage",
    "description": "Cage：为 Claude 特化的轻量化虚拟机，彻底杜绝网络泄露。多平台适配，支持多账号管理、远程部署、移动端操控。",
    "language": "Go",
-   "stars": 12505,
-   "forks": 1443,
+   "stars": 12597,
+   "forks": 1458,
    "license": "MIT",
    "topics": [],
-   "pushed_at": "2026-12-24",
+   "pushed_at": "2026-12-25",
    "starred_at": "2026-11-23T11:17:36Z",
    "category": "finance",
    "category_label": "金融 & 交易",
@@ -540,7 +573,7 @@
    "html_url": "https://github.com/Overstar66/prompt-workbench",
    "description": "Local anime prompt workbench — WD14 image-to-tags, AI expand, 18k+ tag library, one-click MOSS / WAI / Pony prompts. 本地运行的动漫提示词工作台：图反推 · AI 扩写 · 标签拼装 · 三种模型提示词",
    "language": "Python",
-   "stars": 155,
+   "stars": 157,
    "forks": 9,
    "license": "MIT",
    "topics": [
@@ -572,7 +605,7 @@
    "html_url": "https://github.com/nregret/Comfyui-Anima-Tools",
    "description": "artists-tag/charactors-tag-explorer-nodes",
    "language": "JavaScript",
-   "stars": 479,
+   "stars": 478,
    "forks": 29,
    "license": "",
    "topics": [],
@@ -635,7 +668,7 @@
    "html_url": "https://github.com/lingdongbudong/Comfyui-Anima-Wardrobe-V6",
    "description": "ComfyUI 自定义节点：ANIMA3 提示词随机生成器（V6）· 五级 NSFW 档位闸门 + 三层权重 · 角色库 2432 位 / 场景搭配 782 条 / 服装库 167 套（带预览图）· 纯本地零依赖 · 运行时零联网 · 只生成提示词，不生成图片 ｜ 作者灵冻不冻，B 站有插件使用教学视频：space.bilibili.com/516891894 ｜ ⛔ 未经许可禁止商用 · 禁止二次包装分发 / Commercial use & redistribution prohibited",
    "language": "Python",
-   "stars": 133,
+   "stars": 134,
    "forks": 11,
    "license": "NOASSERTION",
    "topics": [
@@ -674,8 +707,8 @@
    "html_url": "https://github.com/Graphify-Labs/graphify",
    "description": "将任何代码库及其文档、SQL 架构、配置和 PDF 转换为可查询的知识图。适用于 Claude Code、Cursor、Codex 和 Gemini CLI 的 /graphify 技能：本地确定性 AST 解析，每条边均已解释，无向量存储。",
    "language": "Python",
-   "stars": 164450,
-   "forks": 15894,
+   "stars": 164747,
+   "forks": 15919,
    "license": "Apache-2.0",
    "topics": [
     "ai-agents",
@@ -708,7 +741,7 @@
     "level": "green",
     "stale": false
    },
-   "updated_today": true
+   "updated_today": false
   },
   {
    "id": "lingdongbudong/Comfyui-K2-Editorial",
@@ -716,8 +749,8 @@
    "html_url": "https://github.com/lingdongbudong/Comfyui-K2-Editorial",
    "description": "ComfyUI 节点：Krea2 白垩光长文提示词自动装配 · 828 母题 × 2432 角色 · 纯本地零联网 · 只生成提示词不生成图片 ｜ 作者灵冻不冻，B 站有插件使用教学视频：space.bilibili.com/516891894 ｜ ⛔ 未经许可禁止商用 · 禁止二次包装分发 / Commercial use & redistribution prohibited",
    "language": "Python",
-   "stars": 261,
-   "forks": 38,
+   "stars": 271,
+   "forks": 39,
    "license": "NOASSERTION",
    "topics": [
     "chinese",
@@ -749,7 +782,7 @@
    "html_url": "https://github.com/goohai/Goohaitools-comfyui",
    "description": "Over 50 practical add-ons, including batch processing for quickly loading folder images, automatic saving at specified DPI, multi-functional mask analysis, automatic correction of human faces, and automatic layout of photos, etc.",
    "language": "Python",
-   "stars": 893,
+   "stars": 896,
    "forks": 64,
    "license": "GPL-3.0",
    "topics": [],
@@ -801,8 +834,8 @@
    "html_url": "https://github.com/zxsos/HGhubX",
    "description": "Cross-platform short-drama client built with Tauri 2, React and Rust.",
    "language": "TypeScript",
-   "stars": 7428,
-   "forks": 3356,
+   "stars": 7463,
+   "forks": 3360,
    "license": "NOASSERTION",
    "topics": [
     "android",
@@ -835,8 +868,8 @@
    "html_url": "https://github.com/togg53192-cmd/jailbreaks",
    "description": "LIST OF ALL MY JAILBREAKS",
    "language": null,
-   "stars": 29719,
-   "forks": 6168,
+   "stars": 30076,
+   "forks": 6217,
    "license": "",
    "topics": [],
    "pushed_at": "2026-12-14",
@@ -857,7 +890,7 @@
    "description": "GIF 工厂：按风格制作像素、人物与宠物、粘土吉祥物、光栅卡与动态海报的 GIF Skill。",
    "language": "Python",
    "stars": 2260,
-   "forks": 252,
+   "forks": 251,
    "license": "MIT",
    "topics": [],
    "pushed_at": "2026-11-20",
@@ -877,8 +910,8 @@
    "html_url": "https://github.com/imputnet/cobalt",
    "description": "best way to save what you love",
    "language": "Svelte",
-   "stars": 48191,
-   "forks": 4357,
+   "stars": 48211,
+   "forks": 4360,
    "license": "AGPL-3.0",
    "topics": [
     "collaboration",
@@ -938,8 +971,8 @@
    "html_url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
    "description": "The only downloader you need. 下载器的集大成者。",
    "language": "Python",
-   "stars": 26257,
-   "forks": 1599,
+   "stars": 26303,
+   "forks": 1597,
    "license": "GPL-3.0",
    "topics": [
     "async",
@@ -962,7 +995,7 @@
     "software",
     "streaming"
    ],
-   "pushed_at": "2026-12-23",
+   "pushed_at": "2026-12-25",
    "starred_at": "2026-11-11T11:19:48Z",
    "category": "download",
    "category_label": "下载 & 爬虫",
@@ -971,7 +1004,7 @@
     "level": "green",
     "stale": false
    },
-   "updated_today": false
+   "updated_today": true
   },
   {
    "id": "OpenSelena/libreget",
@@ -979,8 +1012,8 @@
    "html_url": "https://github.com/OpenSelena/libreget",
    "description": "Open-source download manager & offline media toolbox for YouTube, music, social media, learning platforms & 1,800+ sites. Built with Tauri 2.0, Rust & Svelte.",
    "language": "Rust",
-   "stars": 8174,
-   "forks": 1030,
+   "stars": 8196,
+   "forks": 1032,
    "license": "GPL-3.0",
    "topics": [
     "downloadmanager",
@@ -1013,7 +1046,7 @@
     "level": "green",
     "stale": false
    },
-   "updated_today": true
+   "updated_today": false
   },
   {
    "id": "harry0703/MangoDisk",
@@ -1021,8 +1054,8 @@
    "html_url": "https://github.com/harry0703/MangoDisk",
    "description": "适用于 macOS 和 Windows 的安全第一磁盘清理器和磁盘空间分析器，具有重复文件查找器、大文件清理、应用程序卸载程序和启动管理器",
    "language": "Rust",
-   "stars": 7579,
-   "forks": 526,
+   "stars": 7619,
+   "forks": 529,
    "license": "GPL-3.0",
    "topics": [
     "app-uninstaller",
@@ -1063,7 +1096,7 @@
    "html_url": "https://github.com/Predidit/Kazumi",
    "description": "基于自定义规则的番剧采集APP，支持流媒体在线观看，支持弹幕，支持实时超分辨率。",
    "language": "Dart",
-   "stars": 46863,
+   "stars": 46930,
    "forks": 1633,
    "license": "GPL-3.0",
    "topics": [
@@ -1076,7 +1109,7 @@
     "macos",
     "windows"
    ],
-   "pushed_at": "2026-12-24",
+   "pushed_at": "2026-12-25",
    "starred_at": "2026-11-10T11:13:03Z",
    "category": "download",
    "category_label": "下载 & 爬虫",
@@ -1129,7 +1162,7 @@
    "html_url": "https://github.com/op7418/dsh-guizang-design",
    "description": "歸藏设计 · DeepSeek Harness 插件：网页 PPT、图文卡片、网页排版、去 AI 味四个 skill，一套设计系统；作品库、内容生产工作流、语气档案",
    "language": "HTML",
-   "stars": 1299,
+   "stars": 1304,
    "forks": 70,
    "license": "AGPL-3.0",
    "topics": [
@@ -1155,7 +1188,7 @@
    "html_url": "https://github.com/woniuniuniu/dsh-media-desk",
    "description": "DeepSeek Harness 自媒体工作台插件：一句话记灵感，一键生成脚本、封面、配图和分镜",
    "language": "JavaScript",
-   "stars": 1993,
+   "stars": 2001,
    "forks": 236,
    "license": "MIT",
    "topics": [
@@ -1182,7 +1215,7 @@
    "html_url": "https://github.com/z91772524-ai/pojia-next",
    "description": "四个 AI 客户端的内置提示词一键替换：DSH / WorkBuddy / ZCode / Codex。双击即用、可自证、改前备份、一键还原。免装 Python 单文件 exe；激活码在官方群内按公告领取。",
    "language": null,
-   "stars": 1522,
+   "stars": 1530,
    "forks": 381,
    "license": "MIT",
    "topics": [
@@ -1223,8 +1256,8 @@
    "html_url": "https://github.com/lijigang/ljg-skills",
    "description": "",
    "language": "TypeScript",
-   "stars": 7936,
-   "forks": 871,
+   "stars": 7940,
+   "forks": 870,
    "license": "MIT",
    "topics": [],
    "pushed_at": "2026-11-02",
@@ -1244,8 +1277,8 @@
    "html_url": "https://github.com/Minireel/HGhub",
    "description": "Plug-in media player",
    "language": "Rust",
-   "stars": 15294,
-   "forks": 10030,
+   "stars": 15333,
+   "forks": 10037,
    "license": "NOASSERTION",
    "topics": [
     "android",
@@ -1272,7 +1305,7 @@
    "html_url": "https://github.com/Chenkin-x/Kaloscope-Style-adapter-Comfyui",
    "description": "",
    "language": "Python",
-   "stars": 23,
+   "stars": 24,
    "forks": 1,
    "license": "GPL-3.0",
    "topics": [],
@@ -1293,7 +1326,7 @@
    "html_url": "https://github.com/ukr8b3g-cmyk/MOSS-Image-Character-Catalog",
    "description": "Search a visual catalog of MOSS-Image characters and art styles, preview examples, and copy their prompts.",
    "language": "Python",
-   "stars": 248,
+   "stars": 250,
    "forks": 18,
    "license": "MIT",
    "topics": [],
@@ -1314,8 +1347,8 @@
    "html_url": "https://github.com/OpenMOSS/MOSS-Image",
    "description": "Official repository for MOSS-Image, a 5B-parameter base DiT model with high-quality text rendering, layout generation, and efficient fine-tuning.",
    "language": "Python",
-   "stars": 3354,
-   "forks": 197,
+   "stars": 3362,
+   "forks": 198,
    "license": "Apache-2.0",
    "topics": [
     "controllable-generation",
@@ -1341,7 +1374,7 @@
    "html_url": "https://github.com/Moeblack/moss-image-prompt-skill",
    "description": "MOSS-Image 提示词编译规则集（Agent Skill 格式，CC BY-NC-ND 4.0）",
    "language": null,
-   "stars": 200,
+   "stars": 202,
    "forks": 4,
    "license": "NOASSERTION",
    "topics": [],
@@ -1362,8 +1395,8 @@
    "html_url": "https://github.com/larashero3-dotcom/lieflat-less-ai-tone",
    "description": "一个基于 520 万字语料统计的去 AI 味 skill · An AI-tone removal skill grounded in a 5.2-million-character corpus study",
    "language": "Python",
-   "stars": 11239,
-   "forks": 812,
+   "stars": 11299,
+   "forks": 819,
    "license": "NOASSERTION",
    "topics": [],
    "pushed_at": "2026-11-11",
@@ -1444,8 +1477,8 @@
    "html_url": "https://github.com/hmjz100/LinkSwift",
    "description": "一个基于 JavaScript 的网盘文件下载地址获取工具。基于【网盘直链下载助手】修改 ，支持 百度网盘 / 阿里云盘 / 中国移动云盘 / 天翼云盘 / 迅雷云盘 / 夸克网盘 / UC网盘 / 123云盘 八大网盘",
    "language": "JavaScript",
-   "stars": 44199,
-   "forks": 3129,
+   "stars": 44292,
+   "forks": 3130,
    "license": "AGPL-3.0",
    "topics": [
     "123pan",
@@ -1486,8 +1519,8 @@
    "html_url": "https://github.com/pixelaigc/ComfyUI-MiniMax-H3-Workflow",
    "description": "ComfyUI MiniMax H3 工作流：首尾帧视频、图生视频与文生视频，含 Turbo LoRA 和分辨率总控面板。",
    "language": null,
-   "stars": 820,
-   "forks": 122,
+   "stars": 827,
+   "forks": 123,
    "license": "",
    "topics": [],
    "pushed_at": "2026-09-10",
@@ -1507,8 +1540,8 @@
    "html_url": "https://github.com/wangweihong/comfyui-hairstyle-gallery",
    "description": "ComfyUI 离线发型图库：893 个人体模型发参考图，双语界面与 Qwen Image 2.1 工作流",
    "language": "JavaScript",
-   "stars": 109,
-   "forks": 18,
+   "stars": 108,
+   "forks": 19,
    "license": "NOASSERTION",
    "topics": [],
    "pushed_at": "2026-11-05",
@@ -1528,8 +1561,8 @@
    "html_url": "https://github.com/wangweihong/comfyui-portrait-gallery",
    "description": "ComfyUI 本地中文人像图库节点：1499 张人像参考，完整 PNG 原图、发型筛选与 Qwen Image 2.1 人物换装示例",
    "language": "JavaScript",
-   "stars": 125,
-   "forks": 28,
+   "stars": 124,
+   "forks": 29,
    "license": "NOASSERTION",
    "topics": [],
    "pushed_at": "2026-11-05",
@@ -1549,8 +1582,8 @@
    "html_url": "https://github.com/wangweihong/comfyui-pose-gallery",
    "description": "ComfyUI 中文人体姿势图库节点，支持多视角浏览与 Depth Anything → MOSS SFT 深度控制工作流",
    "language": "JavaScript",
-   "stars": 435,
-   "forks": 62,
+   "stars": 436,
+   "forks": 63,
    "license": "NOASSERTION",
    "topics": [],
    "pushed_at": "2026-11-05",
@@ -1571,7 +1604,7 @@
    "description": "ComfyUI 中文服装图库节点：内置 1407 套服装原图与缩略图，支持搜索、分类和 Qwen Image 2.1 姿态换装流程",
    "language": "JavaScript",
    "stars": 215,
-   "forks": 44,
+   "forks": 45,
    "license": "NOASSERTION",
    "topics": [],
    "pushed_at": "2026-11-05",
@@ -1591,8 +1624,8 @@
    "html_url": "https://github.com/KKKKhazix/agent-autoloop",
    "description": "让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。",
    "language": "TypeScript",
-   "stars": 7603,
-   "forks": 1377,
+   "stars": 7623,
+   "forks": 1378,
    "license": "MIT",
    "topics": [
     "ai-agents",
@@ -1607,7 +1640,7 @@
     "typescript",
     "workflow"
    ],
-   "pushed_at": "2026-12-24",
+   "pushed_at": "2026-12-25",
    "starred_at": "2026-11-04T01:49:31Z",
    "category": "agent",
    "category_label": "AI Agent & Skills",
@@ -1624,8 +1657,8 @@
    "html_url": "https://github.com/f/prompts.chat",
    "description": "精选 ChatGPT 提示词合集，支持自托管。",
    "language": "MDX",
-   "stars": 180736,
-   "forks": 22907,
+   "stars": 181360,
+   "forks": 22939,
    "license": "NOASSERTION",
    "topics": [
     "ai",
@@ -1656,7 +1689,7 @@
     "level": "green",
     "stale": false
    },
-   "updated_today": true
+   "updated_today": false
   },
   {
    "id": "legeling/PromptHub",
@@ -1664,8 +1697,8 @@
    "html_url": "https://github.com/legeling/PromptHub",
    "description": "一款包含了 Prompt管理，Skill管理，Agent管理的一站式AI工具箱，助你高效管理提示词，一键分发skills ，一站式管理Agent资产，并实现云同步，备份，版本管理 | An all-in-one AI toolbox for prompt, agent, and skills management. Reuse prompts, distribute skills with one click, manage agent assets, and support cloud sync, backup, and version control",
    "language": "TypeScript",
-   "stars": 1849,
-   "forks": 219,
+   "stars": 1852,
+   "forks": 217,
    "license": "AGPL-3.0",
    "topics": [
     "agent",
@@ -1685,7 +1718,7 @@
     "level": "green",
     "stale": false
    },
-   "updated_today": true
+   "updated_today": false
   },
   {
    "id": "yang0/handraw-style",
@@ -1693,11 +1726,11 @@
    "html_url": "https://github.com/yang0/handraw-style",
    "description": "手绘风格编号画廊与双语提示词 Skill",
    "language": "HTML",
-   "stars": 8986,
-   "forks": 1044,
+   "stars": 9014,
+   "forks": 1047,
    "license": "NOASSERTION",
    "topics": [],
-   "pushed_at": "2026-12-17",
+   "pushed_at": "2026-12-25",
    "starred_at": "2026-11-01T11:38:00Z",
    "category": "tools",
    "category_label": "效率工具",
@@ -1706,7 +1739,7 @@
     "level": "green",
     "stale": false
    },
-   "updated_today": false
+   "updated_today": true
   },
   {
    "id": "anhao/ai-pose-gallery-zh",
@@ -1714,8 +1747,8 @@
    "html_url": "https://github.com/anhao/ai-pose-gallery-zh",
    "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
    "language": "TypeScript",
-   "stars": 10974,
-   "forks": 2836,
+   "stars": 11031,
+   "forks": 2858,
    "license": "MIT",
    "topics": [
     "ai-art",
@@ -1754,11 +1787,11 @@
    "html_url": "https://github.com/LoveRain1997/h3-prompt-journal",
    "description": "MiniMax H3 提示词工程实验案例研究期刊",
    "language": "HTML",
-   "stars": 617,
-   "forks": 113,
+   "stars": 640,
+   "forks": 115,
    "license": "MIT",
    "topics": [],
-   "pushed_at": "2026-12-21",
+   "pushed_at": "2026-12-25",
    "starred_at": "2026-11-01T09:35:47Z",
    "category": "prompt",
    "category_label": "提示词工程",
@@ -1767,7 +1800,7 @@
     "level": "green",
     "stale": false
    },
-   "updated_today": false
+   "updated_today": true
   },
   {
    "id": "peach-mitao/peach",
@@ -1775,8 +1808,8 @@
    "html_url": "https://github.com/peach-mitao/peach",
    "description": "Peach：本地优先的视频元数据刮削器和媒体管理器。",
    "language": "Python",
-   "stars": 16184,
-   "forks": 1876,
+   "stars": 16191,
+   "forks": 1874,
    "license": "AGPL-3.0",
    "topics": [
     "local-first",
@@ -1804,8 +1837,8 @@
    "html_url": "https://github.com/xiaoyang111222/cn-math-taxonomy",
    "description": "中小学 11 学科知识图谱数据集（JSON）：4,234 知识点、6,671 条先修关系、17,104 道题；对齐国家课程标准与人教版/统编版教材，含沪教版等版本映射。CC BY-NC 4.0。",
    "language": "Python",
-   "stars": 11480,
-   "forks": 3101,
+   "stars": 11515,
+   "forks": 3107,
    "license": "NOASSERTION",
    "topics": [
     "china",
@@ -1846,8 +1879,8 @@
    "html_url": "https://github.com/timoncool/YuE2-Studio",
    "description": "本地AI歌曲生成器，支持可编辑乐谱 —— 在您的GPU上运行YuE2：包含人声的完整歌曲、乐谱、翻唱及精准回放。原生Windows应用，无需Python，安装程序支持自动更新。",
    "language": "TypeScript",
-   "stars": 3306,
-   "forks": 379,
+   "stars": 3336,
+   "forks": 382,
    "license": "MIT",
    "topics": [
     "abc-notation",
@@ -1866,7 +1899,7 @@
     "windows",
     "yue2"
    ],
-   "pushed_at": "2026-12-23",
+   "pushed_at": "2026-12-24",
    "starred_at": "2026-10-30T03:38:03Z",
    "category": "media",
    "category_label": "音乐 & 音频",
@@ -1883,7 +1916,7 @@
    "html_url": "https://github.com/seasnakes/gloria-prompt-archive",
    "description": "光彩跃然 · SEASNAKE 提示词与影像灵感库，Three.js 首页与飞书内容快照",
    "language": "JavaScript",
-   "stars": 72,
+   "stars": 73,
    "forks": 6,
    "license": "MIT",
    "topics": [
@@ -1908,7 +1941,7 @@
    "html_url": "https://github.com/1314521gjy/ComfyUI-Local-Infinite-Canvas",
    "description": "ComfyUI-本地无限画布：本地 Infinite Canvas × ComfyUI 集成（基于 basketikun/infinite-canvas, MIT）。【旧版公测画布·永久停更（v999.0.0 终版召回，不再维护/更新）；正式版＝无界画布 v1.0（新线·插件化），见 wujie-canvas-official-plugins 与官网】",
    "language": "Python",
-   "stars": 261,
+   "stars": 262,
    "forks": 50,
    "license": "NOASSERTION",
    "topics": [],
@@ -1929,8 +1962,8 @@
    "html_url": "https://github.com/linshenkx/prompt-optimizer",
    "description": "AI提示词优化器，用于撰写更优质的提示词并获得更出色的AI生成结果。",
    "language": "TypeScript",
-   "stars": 44033,
-   "forks": 4915,
+   "stars": 44079,
+   "forks": 4921,
    "license": "NOASSERTION",
    "topics": [
     "ai-prompts",
@@ -1944,7 +1977,7 @@
     "prompt-toolkit",
     "prompt-tuning"
    ],
-   "pushed_at": "2026-12-22",
+   "pushed_at": "2026-12-24",
    "starred_at": "2026-10-29T12:56:28Z",
    "category": "prompt",
    "category_label": "提示词工程",
@@ -1961,8 +1994,8 @@
    "html_url": "https://github.com/bilibili/GPT-SoVITS",
    "description": "1 min voice data can also be used to train a good TTS model! (few shot voice cloning)",
    "language": "Python",
-   "stars": 65397,
-   "forks": 6929,
+   "stars": 65460,
+   "forks": 6934,
    "license": "MIT",
    "topics": [
     "text-to-speech",
@@ -1989,8 +2022,8 @@
    "html_url": "https://github.com/openfilm/openfilm",
    "description": "开源AI视频代理：将任意编码代理转变为视频代理，并配备编辑器以修改其生成的所有内容。",
    "language": "JavaScript",
-   "stars": 11189,
-   "forks": 1156,
+   "stars": 11276,
+   "forks": 1167,
    "license": "MIT",
    "topics": [
     "ai-video",
@@ -2040,8 +2073,8 @@
    "html_url": "https://github.com/cyber-xiaoya/cyber-xiaoya-live",
    "description": "赛博小雅直播版 · 组件版数字人（Vidu s2）· 免费开源 AGPL-3.0 · 作者：天工开帧（抖音/B站/YouTube 同名）",
    "language": "Python",
-   "stars": 2498,
-   "forks": 688,
+   "stars": 2514,
+   "forks": 690,
    "license": "AGPL-3.0",
    "topics": [
     "agpl",
@@ -2069,7 +2102,7 @@
    "html_url": "https://github.com/duixcom/Duix-Avatar",
    "description": "🚀 真正开源的 AI 虚拟形象（数字人）工具包，用于离线视频生成和数字人克隆。",
    "language": "C",
-   "stars": 16926,
+   "stars": 16931,
    "forks": 2904,
    "license": "NOASSERTION",
    "topics": [
@@ -2099,8 +2132,8 @@
    "html_url": "https://github.com/moeru-ai/airi",
    "description": "💖🧸 自托管的 Grok 伴侣，一个承载着“妻魂”与赛博生命的容器，将它们带入我们的世界，并立志达到 Neuro-sama 的高度。支持实时语音聊天、《我的世界》和《异星工厂》游戏。支持网页端 / macOS / Windows。",
    "language": "TypeScript",
-   "stars": 52566,
-   "forks": 5322,
+   "stars": 52577,
+   "forks": 5321,
    "license": "MIT",
    "topics": [
     "ai-companion",
@@ -2115,7 +2148,7 @@
     "vrm",
     "vtuber"
    ],
-   "pushed_at": "2026-12-24",
+   "pushed_at": "2026-12-25",
    "starred_at": "2026-10-24T11:06:52Z",
    "category": "video",
    "category_label": "AI 视频创作",
@@ -2132,11 +2165,11 @@
    "html_url": "https://github.com/Niko1221/Strata",
    "description": "任何消费硬件上的Qwen3.8-Flash-Next ：一键安装Windows/Linux。Strata推理引擎， localhost上的OpenAI/Anthropic API ，可选图像输入。",
    "language": "C++",
-   "stars": 68524,
-   "forks": 7692,
+   "stars": 68938,
+   "forks": 7755,
    "license": "MIT",
    "topics": [],
-   "pushed_at": "2026-12-23",
+   "pushed_at": "2026-12-24",
    "starred_at": "2026-10-24T07:59:34Z",
    "category": "tools",
    "category_label": "效率工具",
@@ -2153,7 +2186,7 @@
    "html_url": "https://github.com/Ebony-Vinyl/EAC-design-world",
    "description": "DeepSeek Harness 本地视频制作与设计插件：多轨剪辑、模板与设计体系、原生预览画布和真实文件导出",
    "language": "JavaScript",
-   "stars": 2211,
+   "stars": 2216,
    "forks": 56,
    "license": "AGPL-3.0",
    "topics": [
@@ -2195,8 +2228,8 @@
    "html_url": "https://github.com/2951461586/GPT-Register-Tool",
    "description": "面向 Windows 的 ChatGPT 账号注册、邮箱 OTP、账号管理与支付工作台",
    "language": "Python",
-   "stars": 1233,
-   "forks": 482,
+   "stars": 1247,
+   "forks": 491,
    "license": "MIT",
    "topics": [
     "account-management",
@@ -2248,8 +2281,8 @@
    "html_url": "https://github.com/cheaper-inference/OmniRoute",
    "description": "永不停止编码。免费MIT AI网关：一个端点， 375个提供商（ 150多个免费） ， 1,400多个型号Kimi ， Claude ， GPT ， Gemini ， GLM ， DeepSeek ， MiniMax。适用于Claude Code、Codex、Cursor、OpenCode、Cline和Copilot。配额感知自动回退， RTK +穴居人压缩可节省15-95%的代币、MCP/A2A、桌面/PWA。由900多位贡献者构建",
    "language": "TypeScript",
-   "stars": 95975,
-   "forks": 15355,
+   "stars": 96217,
+   "forks": 15409,
    "license": "MIT",
    "topics": [
     "a2a",
@@ -2273,7 +2306,7 @@
     "qwen",
     "token-saver"
    ],
-   "pushed_at": "2026-12-24",
+   "pushed_at": "2026-12-25",
    "starred_at": "2026-10-23T01:02:00Z",
    "category": "coding",
    "category_label": "AI 编程 & 工具链",
@@ -2290,11 +2323,11 @@
    "html_url": "https://github.com/TheAutomatic/dlss-5-amd-project",
    "description": "特别感谢：各位用户的测试与反馈意见。",
    "language": "C#",
-   "stars": 855,
+   "stars": 857,
    "forks": 29,
    "license": "NOASSERTION",
    "topics": [],
-   "pushed_at": "2026-12-24",
+   "pushed_at": "2026-12-25",
    "starred_at": "2026-10-20T12:11:40Z",
    "category": "tools",
    "category_label": "效率工具",
@@ -2311,7 +2344,7 @@
    "html_url": "https://github.com/GeminiLight/SocialCoach",
    "description": "您的私人情商教练。通过现实的角色扮演和个性化的反馈来培养社交技能并学习处理冲突。",
    "language": "TypeScript",
-   "stars": 536,
+   "stars": 537,
    "forks": 67,
    "license": "Apache-2.0",
    "topics": [
@@ -2341,8 +2374,8 @@
    "html_url": "https://github.com/ZeroLu/awesome-seedance",
    "description": "高保真 Seedance 2.0 提示和 Seedance AI 资源的终极集合。了解 Seedance 2.0 如何用于电影、动漫、UGC、社交媒体、模因和广告。包括 Seedance API 指南和高级视频生成工作流程。",
    "language": "Shell",
-   "stars": 2941,
-   "forks": 331,
+   "stars": 2945,
+   "forks": 332,
    "license": "MIT",
    "topics": [
     "ai",
@@ -2356,7 +2389,7 @@
     "seedance2",
     "video"
    ],
-   "pushed_at": "2026-12-24",
+   "pushed_at": "2026-12-25",
    "starred_at": "2026-10-19T10:10:17Z",
    "category": "learning",
    "category_label": "学习 & 教程",
@@ -2373,8 +2406,8 @@
    "html_url": "https://github.com/LearnPrompt/awesome-seedance",
    "description": "🎬 Evidence-led Seedance 2.5 / 2.0 prompt library: 1000+ cases traced to original posts, 490+ cross-model retest runs, 27 copy-ready templates, 80+ installable AI-video Skills. Synced daily from goodcase.ai. EN / 中文 / 日本語.",
    "language": "JavaScript",
-   "stars": 2914,
-   "forks": 423,
+   "stars": 2927,
+   "forks": 425,
    "license": "MIT",
    "topics": [
     "agent-skill",
@@ -2398,7 +2431,7 @@
     "text-to-video",
     "video-generation"
    ],
-   "pushed_at": "2026-12-23",
+   "pushed_at": "2026-12-24",
    "starred_at": "2026-10-19T10:10:12Z",
    "category": "video",
    "category_label": "AI 视频创作",
@@ -2415,7 +2448,7 @@
    "html_url": "https://github.com/LunarXuan/image-prompt-reverse",
    "description": "高保真AI图像提示Codex逆向工程技巧",
    "language": null,
-   "stars": 1584,
+   "stars": 1595,
    "forks": 160,
    "license": "GPL-3.0",
    "topics": [
@@ -2446,7 +2479,7 @@
    "html_url": "https://github.com/goodseafly/how-to-make-work-pay",
    "description": "教你把工资、加班费和没休完的年假一分不少地要回来，社保断了怎么接、工伤生育怎么办；被针对、被调岗、被裁时知道怎么走、怎么不留尾巴。576 条建议，每条写明花掉什么、换回什么、证据有多硬，来源只引官方文件原文和研究文献。",
    "language": "HTML",
-   "stars": 1580,
+   "stars": 1583,
    "forks": 105,
    "license": "NOASSERTION",
    "topics": [
@@ -2476,8 +2509,8 @@
    "html_url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
    "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
    "language": "JavaScript",
-   "stars": 101374,
-   "forks": 2966,
+   "stars": 101667,
+   "forks": 2984,
    "license": "NOASSERTION",
    "topics": [
     "ai-agents",
@@ -2501,7 +2534,7 @@
     "trae",
     "windows-desktop"
    ],
-   "pushed_at": "2026-12-24",
+   "pushed_at": "2026-12-25",
    "starred_at": "2026-10-19T02:31:07Z",
    "category": "agent",
    "category_label": "AI Agent & Skills",
@@ -2518,8 +2551,8 @@
    "html_url": "https://github.com/maboloshi/github-chinese",
    "description": "GitHub 汉化插件，GitHub 中文化界面。 (GitHub Translation To Chinese)",
    "language": "JavaScript",
-   "stars": 42187,
-   "forks": 2298,
+   "stars": 42326,
+   "forks": 2301,
    "license": "GPL-3.0",
    "topics": [
     "github",
@@ -2546,8 +2579,8 @@
    "html_url": "https://github.com/coreyhaines31/marketingskills",
    "description": "Claude Code 和 AI 代理的营销技巧。 CRO、文案、SEO、分析和增长工程。",
    "language": "JavaScript",
-   "stars": 68183,
-   "forks": 10217,
+   "stars": 68348,
+   "forks": 10246,
    "license": "MIT",
    "topics": [
     "agent-skills",
@@ -2588,8 +2621,8 @@
    "html_url": "https://github.com/ComposioHQ/awesome-claude-skills",
    "description": "用于自定义Claude AI工作流程的精选Claude技能、资源和工具列表",
    "language": "Python",
-   "stars": 82157,
-   "forks": 10524,
+   "stars": 82210,
+   "forks": 10538,
    "license": "",
    "topics": [
     "agent-skills",
@@ -2627,8 +2660,8 @@
    "html_url": "https://github.com/yetone/magpie",
    "description": "每个代理的模型。一处。来自菜单栏的 DeepSeek 上的 Codex、Kimi 上的 Claude Code。",
    "language": "Go",
-   "stars": 51758,
-   "forks": 4936,
+   "stars": 52093,
+   "forks": 4971,
    "license": "MIT",
    "topics": [
     "ai-agents",
@@ -2647,7 +2680,7 @@
     "macos",
     "windows"
    ],
-   "pushed_at": "2026-12-24",
+   "pushed_at": "2026-12-25",
    "starred_at": "2026-10-16T13:25:14Z",
    "category": "tools",
    "category_label": "效率工具",
@@ -2664,8 +2697,8 @@
    "html_url": "https://github.com/morluto/rea",
    "description": "使用代理对任何内容进行逆向工程，从应用程序行为到本机二进制文件。",
    "language": "TypeScript",
-   "stars": 509230,
-   "forks": 121237,
+   "stars": 510216,
+   "forks": 121350,
    "license": "MIT",
    "topics": [
     "agent-skills",
@@ -2689,7 +2722,7 @@
     "touhou",
     "typescript"
    ],
-   "pushed_at": "2026-12-24",
+   "pushed_at": "2026-12-25",
    "starred_at": "2026-10-16T08:27:23Z",
    "category": "agent",
    "category_label": "AI Agent & Skills",
@@ -2706,7 +2739,7 @@
    "html_url": "https://github.com/1314521gjy/ninfer-fusion-kvmem",
    "description": "面向 Windows / NVIDIA GPU 的长上下文推理实验：以 KVMem 环为主线，融合流式（streaming）的「缺页可拉回、容量不够就按账让位」，让设备 KV 池可以小于逻辑上下文；配主机 KV 存储、按需检索与分段注入网关，多轮仍能复用上下文，超出池的题面走分片而不是静默错",
    "language": "C++",
-   "stars": 618,
+   "stars": 620,
    "forks": 51,
    "license": "Apache-2.0",
    "topics": [],
@@ -2727,19 +2760,24 @@
    "html_url": "https://github.com/TencentCloud/Octop",
    "description": "更智能、自托管的人工智能助手——多用户、多代理。",
    "language": "Python",
-   "stars": 13912,
-   "forks": 1962,
+   "stars": 13995,
+   "forks": 1970,
    "license": "MIT",
    "topics": [
     "agent",
+    "agent-memory",
     "agentic-ai",
-    "ai",
-    "ai-agent",
-    "ai-agents",
+    "docker",
+    "harness",
+    "knowledge-base",
     "local-first",
-    "long-term-memory"
+    "long-term-memory",
+    "multi-agent",
+    "openclaw",
+    "python",
+    "self-hosted"
    ],
-   "pushed_at": "2026-12-24",
+   "pushed_at": "2026-12-25",
    "starred_at": "2026-10-14T00:04:08Z",
    "category": "assistant",
    "category_label": "AI 助手 & 应用",
@@ -2790,7 +2828,7 @@
    "html_url": "https://github.com/Omnls/system-prompts-and-models-of-ai-tools-chinese",
    "description": "AI编程工具中文提示词合集，包含Cursor、Antigravity、VSCode Agent等多种AI编程工具的提示词，为中文开发者提供AI辅助编程参考资源。持续更新中文编程Rules和最新AI编程提示词。",
    "language": "JavaScript",
-   "stars": 431,
+   "stars": 430,
    "forks": 78,
    "license": "MIT",
    "topics": [
@@ -2848,7 +2886,7 @@
    "html_url": "https://github.com/MisakaZentai/world-execute-me-dsh-pv",
    "description": "Mili world.execute(me) 的代码渲染 TUI 粉丝 PV；带有 DeepSeek Harness 风格的聊天窗口。麻省理工学院代码； CC BY-NC-SA 4.0 艺术品。",
    "language": "Python",
-   "stars": 751,
+   "stars": 753,
    "forks": 66,
    "license": "MIT",
    "topics": [],
@@ -2869,8 +2907,8 @@
    "html_url": "https://github.com/Neet-Nestor/Telegram-Media-Downloader",
    "description": "即使群组限制下载，该脚本也允许您从 Telegram 网络下载图像和视频。",
    "language": "JavaScript",
-   "stars": 7169,
-   "forks": 695,
+   "stars": 7185,
+   "forks": 694,
    "license": "GPL-3.0",
    "topics": [
     "greasyfork",
@@ -2897,8 +2935,8 @@
    "html_url": "https://github.com/KKKKhazix/AIHOT",
    "description": "一个自己找热点、自己写日报的网站框架。把信源和精选标准换成你的，它就是你的行业热点站。",
    "language": "TypeScript",
-   "stars": 12524,
-   "forks": 2848,
+   "stars": 12567,
+   "forks": 2856,
    "license": "MIT",
    "topics": [
     "ai",
@@ -2914,7 +2952,7 @@
     "self-hosted",
     "typescript"
    ],
-   "pushed_at": "2026-12-23",
+   "pushed_at": "2026-12-24",
    "starred_at": "2026-09-29T08:44:01Z",
    "category": "info",
    "category_label": "资讯聚合 & 信息抓取",
@@ -2931,7 +2969,7 @@
    "html_url": "https://github.com/inksans114/FlowTodo-FluentUI-version",
    "description": "让想法，有下一步。Fluent 风格桌面待办、AI 规划与沉浸专注工具，基于 PySide6 / QML。",
    "language": "Python",
-   "stars": 28,
+   "stars": 29,
    "forks": 3,
    "license": "MIT",
    "topics": [
@@ -2961,8 +2999,8 @@
    "html_url": "https://github.com/Achilng/floral-notepaper",
    "description": "花笺，轻量优雅的跨平台桌面便签工具，支持 Markdown 编辑与预览",
    "language": "Rust",
-   "stars": 5795,
-   "forks": 357,
+   "stars": 5797,
+   "forks": 361,
    "license": "MIT",
    "topics": [
     "macos",
@@ -2991,8 +3029,8 @@
    "html_url": "https://github.com/zyronon/TypeWords",
    "description": "练习英语，一击，前进一步",
    "language": "Vue",
-   "stars": 12781,
-   "forks": 1555,
+   "stars": 12791,
+   "forks": 1556,
    "license": "GPL-3.0",
    "topics": [
     "english-learn",
@@ -3019,8 +3057,8 @@
    "html_url": "https://github.com/Comfy-Org/ComfyUI",
    "description": "功能强大的模块化扩散模型 GUI 与后端。",
    "language": "Python",
-   "stars": 152762,
-   "forks": 18443,
+   "stars": 152929,
+   "forks": 18464,
    "license": "GPL-3.0",
    "topics": [
     "ai",
@@ -3030,7 +3068,7 @@
     "pytorch",
     "stable-diffusion"
    ],
-   "pushed_at": "2026-12-24",
+   "pushed_at": "2026-12-25",
    "starred_at": "2026-09-08T06:33:21Z",
    "category": "image",
    "category_label": "AI 图像生成",
@@ -3047,8 +3085,8 @@
    "html_url": "https://github.com/bojieli/ai-agent-book",
    "description": "《深入理解 AI Agent：设计原理与工程实践》（李博杰 著）开源主仓库：全书正文、编译版 PDF 与按章配套代码",
    "language": "Python",
-   "stars": 62044,
-   "forks": 7348,
+   "stars": 62142,
+   "forks": 7358,
    "license": "Apache-2.0",
    "topics": [
     "agent",
@@ -3082,7 +3120,7 @@
    "html_url": "https://github.com/larashero3-dotcom/writing-dna-skill",
    "description": "写作蒸馏器.skill｜蒸馏复刻任意写作风格的 agent skill | Writing DNA Distiller - distill and recreate any writing style as an agent skill",
    "language": null,
-   "stars": 3603,
+   "stars": 3616,
    "forks": 329,
    "license": "NOASSERTION",
    "topics": [
@@ -3134,8 +3172,8 @@
    "html_url": "https://github.com/glanceapp/glance",
    "description": "一个自托管仪表板，将您的所有提要放在一个地方",
    "language": "Go",
-   "stars": 38778,
-   "forks": 1579,
+   "stars": 38798,
+   "forks": 1584,
    "license": "AGPL-3.0",
    "topics": [
     "aggregator",
@@ -3162,7 +3200,7 @@
     "level": "green",
     "stale": false
    },
-   "updated_today": true
+   "updated_today": false
   },
   {
    "id": "xiangyugongzuoliu/awesome-rss-feeds-list",
@@ -3171,7 +3209,7 @@
    "description": "🌐 全网最全 RSS 订阅源汇总",
    "language": null,
    "stars": 325,
-   "forks": 31,
+   "forks": 32,
    "license": "CC0-1.0",
    "topics": [
     "awesome",
@@ -3200,8 +3238,8 @@
    "html_url": "https://github.com/sansan0/TrendRadar",
    "description": "⭐AI-driven public opinion & trend monitor with multi-platform aggregation, RSS, web search, MCP & smart alerts.🎯 告别信息过载，你的 AI 舆情监控助手与热点筛选工具！聚合多平台热点 + RSS 订阅 + 定时联网搜索，支持关键词与 AI 智能筛选。AI 翻译 + AI 分析简报直推手机，支持接入 MCP 架构，赋能 AI 自然语言对话分析、实时检索、情感洞察与趋势预测。支持 Docker，数据本地/云端自持。集成微信/飞书/钉钉/Telegram/邮件/ntfy/Bark/Slack 等渠道智能推送。",
    "language": "TypeScript",
-   "stars": 64733,
-   "forks": 25006,
+   "stars": 64775,
+   "forks": 25003,
    "license": "GPL-3.0",
    "topics": [
     "ai",
@@ -3242,8 +3280,8 @@
    "html_url": "https://github.com/ginobefun/BestBlogs",
    "description": "bestblogs.dev - 汇集顶级编程、人工智能、产品、科技文章，大语言模型摘要评分辅助阅读，探索编程和技术未来",
    "language": "TypeScript",
-   "stars": 4119,
-   "forks": 370,
+   "stars": 4121,
+   "forks": 369,
    "license": "",
    "topics": [
     "ai",
@@ -3268,7 +3306,7 @@
    "html_url": "https://github.com/foryourhealth111-pixel/Vibe-Skills",
    "description": "AI 代理的智能技能路由和工作流程编排 — +21.12 pp 奖励，在带有 DeepSeekV4Flash-VE 的 SkillsBench 上为 −29.6% 代币。",
    "language": "Python",
-   "stars": 3889,
+   "stars": 3891,
    "forks": 347,
    "license": "Apache-2.0",
    "topics": [
@@ -3439,7 +3477,7 @@
    "html_url": "https://github.com/SiriusFzh/NovaForge",
    "description": "锻造你的知识体系 | 考研·考公·专业课·科研·项目·竞赛通用笔记模板。LaTeX+Typst+Markdown三版本，7步模块化结构，6种场景模板，一键换色，开箱即用。",
    "language": "TeX",
-   "stars": 802,
+   "stars": 806,
    "forks": 26,
    "license": "MIT",
    "topics": [
@@ -3466,8 +3504,8 @@
    "html_url": "https://github.com/Evil0ctal/Douyin_TikTok_Download_API",
    "description": "🚀 自托管的抖音、TikTok 数据采集与无水印视频下载 API，支持 AI agent 通过 MCP 调用与离线语音转文字，Docker 一键部署。| Self-hosted TikTok & Douyin scraper and no-watermark video downloader — async REST API, MCP server for AI agents, CLI and web console, plus offline speech-to-text for downloaded videos. Self-healing identity pool, PostgreSQL archive, one docker compose up.",
    "language": "Python",
-   "stars": 22132,
-   "forks": 3063,
+   "stars": 22157,
+   "forks": 3068,
    "license": "Apache-2.0",
    "topics": [
     "crawler",
@@ -3490,7 +3528,7 @@
     "video-downloader",
     "web-scraping"
    ],
-   "pushed_at": "2026-12-06",
+   "pushed_at": "2026-12-25",
    "starred_at": "2026-08-21T08:43:29Z",
    "category": "download",
    "category_label": "下载 & 爬虫",
@@ -3499,7 +3537,7 @@
     "level": "green",
     "stale": false
    },
-   "updated_today": false
+   "updated_today": true
   },
   {
    "id": "fufankeji/deepseek-harness-studio",
@@ -3507,7 +3545,7 @@
    "html_url": "https://github.com/fufankeji/deepseek-harness-studio",
    "description": "DeepSeek Harness 零代码桌面端｜一键启动，支持 Windows 与 macOS；内置插件发现、热点插件推送、一键安装与管理、AI 智能推荐和视觉增强。",
    "language": "TypeScript",
-   "stars": 743,
+   "stars": 744,
    "forks": 84,
    "license": "MIT",
    "topics": [
@@ -3541,11 +3579,11 @@
    "html_url": "https://github.com/dontbesilent2025/dbskill",
    "description": "dontbesilent 的商业诊断 Skills",
    "language": "Python",
-   "stars": 11818,
-   "forks": 1365,
+   "stars": 11828,
+   "forks": 1366,
    "license": "NOASSERTION",
    "topics": [],
-   "pushed_at": "2026-12-24",
+   "pushed_at": "2026-12-25",
    "starred_at": "2026-08-20T09:57:28Z",
    "category": "tools",
    "category_label": "效率工具",
@@ -3562,8 +3600,8 @@
    "html_url": "https://github.com/HKUDS/DeepTutor",
    "description": "DeepTutor：终身个性化 AI 辅导系统。",
    "language": "Python",
-   "stars": 68973,
-   "forks": 8360,
+   "stars": 69138,
+   "forks": 8378,
    "license": "Apache-2.0",
    "topics": [
     "ai-agents",
@@ -3585,7 +3623,7 @@
     "level": "green",
     "stale": false
    },
-   "updated_today": true
+   "updated_today": false
   },
   {
    "id": "SYuan03/Skill-Anything",
@@ -3630,8 +3668,8 @@
    "html_url": "https://github.com/kangarooking/cangjie-skill",
    "description": "把书、长视频、播客等高价值内容蒸馏成可执行的 Agent Skills（Distill high-value content from books, long-form videos, podcasts, and more into executable Agent Skills）",
    "language": "Python",
-   "stars": 13923,
-   "forks": 1638,
+   "stars": 13946,
+   "forks": 1635,
    "license": "MIT",
    "topics": [
     "agent-workflows",
@@ -3690,8 +3728,8 @@
    "html_url": "https://github.com/anywhere-labs/dsh-desktop",
    "description": "为 DeepSeek Harness (DSH) 插件生态打造的现代化桌面端解决方案。万物皆「插件」，桌面本身也是「插件」。",
    "language": "TypeScript",
-   "stars": 38163,
-   "forks": 1716,
+   "stars": 38210,
+   "forks": 1718,
    "license": "MIT",
    "topics": [
     "cordis",
@@ -3712,7 +3750,7 @@
     "level": "green",
     "stale": false
    },
-   "updated_today": true
+   "updated_today": false
   },
   {
    "id": "vinhhien112/img2obj",
@@ -3720,7 +3758,7 @@
    "html_url": "https://github.com/vinhhien112/img2obj",
    "description": "Codex插件，可将附加的对象图像转换为仅限代码、动画就绪的程序化Three.js模型。",
    "language": "Python",
-   "stars": 1696,
+   "stars": 1699,
    "forks": 169,
    "license": "MIT",
    "topics": [],
@@ -3741,8 +3779,8 @@
    "html_url": "https://github.com/Vincentwei1021/video-shotcraft",
    "description": "面向 Claude Code / Codex 的 AI 视频技能，用 Remotion 制作电影级产品视频，含 152 个镜头卡片与 209 个动效预览。",
    "language": "TypeScript",
-   "stars": 28706,
-   "forks": 2611,
+   "stars": 28904,
+   "forks": 2631,
    "license": "Apache-2.0",
    "topics": [
     "agent-skills",
@@ -3760,7 +3798,7 @@
     "video-generation",
     "video-production"
    ],
-   "pushed_at": "2026-12-23",
+   "pushed_at": "2026-12-24",
    "starred_at": "2026-08-16T16:18:42Z",
    "category": "video",
    "category_label": "AI 视频创作",
@@ -3777,7 +3815,7 @@
    "html_url": "https://github.com/mingchen666/Reviva",
    "description": "Local-first AI learning workspace — ask, note, review and create around your own materials. Wiki KB, Agents, Skills, creation tools.Private NotebookLM Alternative.AI 学习工作台，围绕你的资料完成问答、笔记、复习和创作输出。本地优先，多模型，Wiki 知识库，AI Agent，创作工具。本地 NotebookLM",
    "language": "Python",
-   "stars": 380,
+   "stars": 381,
    "forks": 45,
    "license": "NOASSERTION",
    "topics": [
@@ -3809,7 +3847,7 @@
    "html_url": "https://github.com/pireel/pireel",
    "description": "Capcut ChatCut的开源、替代品。任何AI代理都可以通过MCP驾驶。",
    "language": "TypeScript",
-   "stars": 1610,
+   "stars": 1612,
    "forks": 144,
    "license": "AGPL-3.0",
    "topics": [
@@ -3843,8 +3881,8 @@
    "html_url": "https://github.com/baidu/Unlimited-OCR",
    "description": "无限的OCR工作：迎接一次性长距离解析的时代。",
    "language": "Python",
-   "stars": 33835,
-   "forks": 3680,
+   "stars": 33844,
+   "forks": 3679,
    "license": "MIT",
    "topics": [],
    "pushed_at": "2026-12-24",
@@ -3856,7 +3894,7 @@
     "level": "green",
     "stale": false
    },
-   "updated_today": true
+   "updated_today": false
   },
   {
    "id": "kadevin/ilab-conjure",
@@ -3864,7 +3902,7 @@
    "html_url": "https://github.com/kadevin/ilab-conjure",
    "description": "本地优先的多模型 AI 图片生成工作台，支持 GPT Image、Gemini、图像编辑、素材库、模板与并发任务。Local-first AI image workbench for GPT Image & Gemini, with editing, reusable assets, templates and task history.",
    "language": "JavaScript",
-   "stars": 753,
+   "stars": 754,
    "forks": 126,
    "license": "AGPL-3.0",
    "topics": [
@@ -3934,7 +3972,7 @@
    "html_url": "https://github.com/88lin/video_vip",
    "description": "全网VIP视频免费破解脚本，通过集成多个第三方解析接口，去除广告，解锁视频网站的会员限制，让用户享受免费的视频观看体验。适配PC+移动，支持爱奇艺、腾讯、优酷、芒果TV、bilibili等主流视频平台！脚本长期维护更新，完全免费",
    "language": "JavaScript",
-   "stars": 7547,
+   "stars": 7556,
    "forks": 775,
    "license": "",
    "topics": [
@@ -3961,8 +3999,8 @@
    "html_url": "https://github.com/666ghj/BettaFish",
    "description": "微舆：人人可用的多Agent舆情分析助手，打破信息茧房，还原舆情原貌，预测未来走向，辅助决策！从0实现，不依赖任何框架。",
    "language": "Python",
-   "stars": 42911,
-   "forks": 7648,
+   "stars": 42918,
+   "forks": 7647,
    "license": "",
    "topics": [
     "agent-framework",
@@ -4015,7 +4053,7 @@
    "description": "酷狗音乐 Node.js API service",
    "language": "JavaScript",
    "stars": 1181,
-   "forks": 747,
+   "forks": 750,
    "license": "MIT",
    "topics": [
     "api",
@@ -4042,8 +4080,8 @@
    "html_url": "https://github.com/d2l-ai/d2l-zh",
    "description": "《动手学深度学习》：面向中文读者、能运行、可讨论。中英文版被70多个国家的500多所大学用于教学。",
    "language": "Python",
-   "stars": 83114,
-   "forks": 12478,
+   "stars": 83120,
+   "forks": 12475,
    "license": "Apache-2.0",
    "topics": [
     "book",
@@ -4072,8 +4110,8 @@
    "html_url": "https://github.com/zhaoxuya520/reverse-skill",
    "description": "Reverse Engineering / Authorized Penetration Testing / Security Research Skill Router Pack AI-powered routing + On-demand toolchain bootstrapping + Self-evolving knowledge base Supports Claude Code, Kiro, Cursor, Cline, and other AI coding clients 逆向/渗透/安全技能路由包 - AI 自动路由 + 按需自举工具链 + 自动进化经验库 | 支持 Claude Code / Kiro / Cursor / Cline 等代码 AI 客户端",
    "language": "PowerShell",
-   "stars": 46742,
-   "forks": 7044,
+   "stars": 46796,
+   "forks": 7055,
    "license": "MIT",
    "topics": [],
    "pushed_at": "2026-12-20",
@@ -4093,8 +4131,8 @@
    "html_url": "https://github.com/RapidAI/RapidOCR",
    "description": "📄 出色的OCR多种编程语言工具包，基于ONNX Runtime、OpenVINO、MNN、PaddlePaddle、TensorRT和PyTorch。",
    "language": "Python",
-   "stars": 8905,
-   "forks": 812,
+   "stars": 8916,
+   "forks": 811,
    "license": "Apache-2.0",
    "topics": [
     "chineseocr",
@@ -4110,7 +4148,7 @@
     "rapidocr",
     "tensorrt"
    ],
-   "pushed_at": "2026-12-24",
+   "pushed_at": "2026-12-25",
    "starred_at": "2026-08-02T05:12:37Z",
    "category": "ocr",
    "category_label": "OCR & 文档识别",
@@ -4127,8 +4165,8 @@
    "html_url": "https://github.com/521xueweihan/HelloGitHub",
    "description": ":octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub.",
    "language": "Python",
-   "stars": 197633,
-   "forks": 13597,
+   "stars": 197995,
+   "forks": 13608,
    "license": "",
    "topics": [
     "awesome",
@@ -4153,8 +4191,8 @@
    "html_url": "https://github.com/hiroi-sora/Umi-OCR",
    "description": "OCR software, free and offline. 开源、免费的离线OCR软件。支持截屏/批量导入图片，PDF文档识别，排除水印/页眉页脚，扫描/生成二维码。内置多国语言库。",
    "language": "Python",
-   "stars": 49673,
-   "forks": 4850,
+   "stars": 49699,
+   "forks": 4848,
    "license": "MIT",
    "topics": [
     "ocr",
@@ -4182,7 +4220,7 @@
    "html_url": "https://github.com/popopo-99/zy-cinematic-realism",
    "description": "将简单的场景创意转化为克制、物理上可信的AIGC电影提示。",
    "language": "Python",
-   "stars": 757,
+   "stars": 758,
    "forks": 67,
    "license": "NOASSERTION",
    "topics": [],
@@ -4203,8 +4241,8 @@
    "html_url": "https://github.com/shengjidaguai-china/goutoujunshi",
    "description": "一个先接住情绪、再分析关系并给出可执行策略的 Codex 恋爱军师，内置心理、法律、社会、人文、哲学、婚姻家庭与性学知识库，支持多元关系。",
    "language": "Python",
-   "stars": 11004,
-   "forks": 1098,
+   "stars": 11024,
+   "forks": 1101,
    "license": "MIT",
    "topics": [
     "ai-agent",
@@ -4232,7 +4270,7 @@
    "html_url": "https://github.com/alibaba/page-agent",
    "description": "JavaScript页面内GUI代理。使用自然语言控制Web界面。",
    "language": "TypeScript",
-   "stars": 29809,
+   "stars": 29810,
    "forks": 2637,
    "license": "MIT",
    "topics": [
@@ -4262,7 +4300,7 @@
    "html_url": "https://github.com/AlephAITech/WorkBuddyGuide",
    "description": "A practical, open-source guide to mastering WorkBuddy through real-world workflows.开源的 WorkBuddy 实战蓝皮书：教程、真实工作流、Skills、MCP、自动化与多智能体实践。",
    "language": "TypeScript",
-   "stars": 4046,
+   "stars": 4049,
    "forks": 580,
    "license": "MIT",
    "topics": [
@@ -4292,7 +4330,7 @@
    "html_url": "https://github.com/freestylefly/CodexGuide",
    "description": "CodexGuide：面向全球初学者、创作者、开发者与团队的 Codex 实践指南",
    "language": "TypeScript",
-   "stars": 4139,
+   "stars": 4143,
    "forks": 363,
    "license": "MIT",
    "topics": [],
@@ -4313,7 +4351,7 @@
    "html_url": "https://github.com/kanadeblisst00/WechatVideoSniffer2.0",
    "description": "保存视频号的视频、图集、作品信息，以及可选的评论、二级回复和弹幕，支持账号批量、关键词采集。",
    "language": null,
-   "stars": 943,
+   "stars": 944,
    "forks": 188,
    "license": "",
    "topics": [],
@@ -4334,11 +4372,11 @@
    "html_url": "https://github.com/guoyue2010/lxmusic-",
    "description": "lxmusic(洛雪音乐)全网最新最全音源",
    "language": "JavaScript",
-   "stars": 7810,
-   "forks": 376,
+   "stars": 7838,
+   "forks": 378,
    "license": "Apache-2.0",
    "topics": [],
-   "pushed_at": "2026-12-20",
+   "pushed_at": "2026-12-24",
    "starred_at": "2026-07-07T09:56:41Z",
    "category": "media",
    "category_label": "音乐 & 音频",
@@ -4355,8 +4393,8 @@
    "html_url": "https://github.com/UnblockNeteaseMusic/server",
    "description": "恢复网易云音乐不可用的歌曲（重构和增强版）",
    "language": "JavaScript",
-   "stars": 7903,
-   "forks": 786,
+   "stars": 7906,
+   "forks": 788,
    "license": "LGPL-3.0",
    "topics": [
     "hacktoberfest"
@@ -4378,8 +4416,8 @@
    "html_url": "https://github.com/NeteaseCloudMusicApiEnhanced/api-enhanced",
    "description": "🔍 网易云音乐 Node.js API Services (Half Refactor & Enhanced) 全网最全的网易云音乐API接口",
    "language": "JavaScript",
-   "stars": 2401,
-   "forks": 4124,
+   "stars": 2402,
+   "forks": 4131,
    "license": "",
    "topics": [
     "api",
@@ -4409,8 +4447,8 @@
    "html_url": "https://github.com/aishwaryanr/awesome-generative-ai-guide",
    "description": "生成式人工智能研究更新、访谈资源、笔记本等一站式存储库！",
    "language": "HTML",
-   "stars": 30723,
-   "forks": 6147,
+   "stars": 30738,
+   "forks": 6149,
    "license": "MIT",
    "topics": [
     "awesome",
@@ -4439,8 +4477,8 @@
    "html_url": "https://github.com/OpenMontageInc/OpenMontage",
    "description": "Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and animation to voiceovers, editing and final rendering.",
    "language": "Python",
-   "stars": 90732,
-   "forks": 12410,
+   "stars": 90933,
+   "forks": 12446,
    "license": "AGPL-3.0",
    "topics": [
     "agent",
@@ -4480,8 +4518,8 @@
    "html_url": "https://github.com/Lightricks/LTX-2",
    "description": "LTX-2音视频生成模型的官方Python推理和LoRA训练器包。",
    "language": "Python",
-   "stars": 10795,
-   "forks": 1746,
+   "stars": 10805,
+   "forks": 1750,
    "license": "Apache-2.0",
    "topics": [
     "generative-ai",
@@ -4526,8 +4564,8 @@
    "html_url": "https://github.com/openai/codex-plugin-cc",
    "description": "使用Claude Code的Codex来查看代码或委派任务。",
    "language": "JavaScript",
-   "stars": 36149,
-   "forks": 2508,
+   "stars": 36166,
+   "forks": 2509,
    "license": "Apache-2.0",
    "topics": [],
    "pushed_at": "2026-07-08",
@@ -4547,8 +4585,8 @@
    "html_url": "https://github.com/NanmiCoder/MediaCrawler",
    "description": "该项目已永久停止维护，所有历史代码已彻底删除。This project is permanently discontinued and all source code has been deleted.",
    "language": null,
-   "stars": 71784,
-   "forks": 13582,
+   "stars": 71763,
+   "forks": 13579,
    "license": "",
    "topics": [],
    "pushed_at": "2026-12-08",
@@ -4568,7 +4606,7 @@
    "html_url": "https://github.com/lanxiuyun/Catrace",
    "description": "Catrace ：每个通知都是插件",
    "language": "Rust",
-   "stars": 295,
+   "stars": 296,
    "forks": 20,
    "license": "AGPL-3.0",
    "topics": [
@@ -4610,7 +4648,7 @@
    "html_url": "https://github.com/XxHuberrr/Mineradio-paused",
    "description": "Mineradio 官网：mineradio.cn ｜ 一款以电影镜头、粒子视觉和歌词舞台为核心的沉浸式音乐播放器。",
    "language": "JavaScript",
-   "stars": 11564,
+   "stars": 11567,
    "forks": 914,
    "license": "NOASSERTION",
    "topics": [],
@@ -4665,7 +4703,7 @@
     "level": "green",
     "stale": false
    },
-   "updated_today": true
+   "updated_today": false
   },
   {
    "id": "mistydew/tokenicode-deepseek-alpha",
@@ -4694,8 +4732,8 @@
    "html_url": "https://github.com/qiye45/wechatDownload",
    "description": "微信公众号文章批量下载工具，支持评论、合集下载，支持保存html/mhtml/md/pdf/docx/csv文件，保存文章内图片、视频、音频文件，支持MCP/Skill调用",
    "language": "HTML",
-   "stars": 10327,
-   "forks": 1169,
+   "stars": 10332,
+   "forks": 1166,
    "license": "",
    "topics": [
     "download",
@@ -4719,7 +4757,7 @@
    "html_url": "https://github.com/bozhouDev/codex-orange-book",
    "description": "Codex 橙皮书：从安装到实战案例的全链路 Codex 使用指南（非官方开源，含可下载 PDF）",
    "language": "HTML",
-   "stars": 3644,
+   "stars": 3645,
    "forks": 349,
    "license": "MIT",
    "topics": [],
@@ -4740,8 +4778,8 @@
    "html_url": "https://github.com/nexu-io/open-design",
    "description": "开源的 Claude Design 替代品：本地优先桌面应用，让编码智能体成为设计引擎（原型、落地页、看板、幻灯片、图片视频），支持 20+ CLI。",
    "language": "TypeScript",
-   "stars": 113327,
-   "forks": 12675,
+   "stars": 113473,
+   "forks": 12686,
    "license": "Apache-2.0",
    "topics": [
     "agent-skills",
@@ -4765,7 +4803,7 @@
     "ui-generator",
     "vibe-coding"
    ],
-   "pushed_at": "2026-12-24",
+   "pushed_at": "2026-12-25",
    "starred_at": "2026-06-26T08:05:05Z",
    "category": "frontend",
    "category_label": "前端 & 设计系统",
@@ -4782,8 +4820,8 @@
    "html_url": "https://github.com/GitHubDaily/GitHubDaily",
    "description": "坚持分享 GitHub 上高质量、有趣实用的开源技术教程、开发者工具、编程网站、技术资讯。A list cool, interesting projects of GitHub.",
    "language": null,
-   "stars": 48778,
-   "forks": 4720,
+   "stars": 48794,
+   "forks": 4722,
    "license": "",
    "topics": [
     "ai",
@@ -4820,7 +4858,7 @@
    "html_url": "https://github.com/Lling0000/Vibe_coding_guide",
    "description": "中文优先的 Vibe Coding / AI coding engineering workflow guide: specs, agents, worktrees, skills, CI, and review.",
    "language": "JavaScript",
-   "stars": 254,
+   "stars": 255,
    "forks": 28,
    "license": "MIT",
    "topics": [
@@ -4862,7 +4900,7 @@
    "html_url": "https://github.com/zhukunpenglinyutong/desktop-cc-gui",
    "description": "CC GUI客户端（专为开发人员设计的VibeCoding平台）",
    "language": "TypeScript",
-   "stars": 4681,
+   "stars": 4680,
    "forks": 450,
    "license": "MIT",
    "topics": [
@@ -4884,7 +4922,7 @@
     "level": "green",
     "stale": false
    },
-   "updated_today": true
+   "updated_today": false
   },
   {
    "id": "yizhiyanhua-ai/fireworks-tech-graph",
@@ -4892,7 +4930,7 @@
    "html_url": "https://github.com/yizhiyanhua-ai/fireworks-tech-graph",
    "description": "从自然语言生成高质量的SVG + PNG技术图。7种样式、UML支持和AI/Agent工作流程模式。",
    "language": "Python",
-   "stars": 12242,
+   "stars": 12247,
    "forks": 951,
    "license": "MIT",
    "topics": [
@@ -4921,7 +4959,7 @@
    "description": "通过GitHub Actions和GLM支持的CAPTCHA解决方案，自动领取Epic Games每周免费游戏。",
    "language": "Python",
    "stars": 295,
-   "forks": 302,
+   "forks": 301,
    "license": "GPL-3.0",
    "topics": [
     "automation",
@@ -4946,8 +4984,8 @@
    "html_url": "https://github.com/PDFMathTranslate-next/PDFMathTranslate-next",
    "description": "PDF scientific paper translation with preserved formats - 基于 AI 完整保留排版的 PDF 文档全文双语翻译，支持 Google/DeepL/Ollama/OpenAI 等服务，提供 CLI/GUI/Docker",
    "language": "Python",
-   "stars": 3250,
-   "forks": 208,
+   "stars": 3251,
+   "forks": 209,
    "license": "AGPL-3.0",
    "topics": [],
    "pushed_at": "2026-11-07",
@@ -4967,7 +5005,7 @@
    "html_url": "https://github.com/Haleclipse/CCometixLine",
    "description": "用Rust编写的Claude Code状态线工具",
    "language": "Rust",
-   "stars": 3591,
+   "stars": 3593,
    "forks": 227,
    "license": "",
    "topics": [],
@@ -5009,8 +5047,8 @@
    "html_url": "https://github.com/VoltAgent/claude-code-skills",
    "description": "Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.",
    "language": null,
-   "stars": 38525,
-   "forks": 4573,
+   "stars": 38552,
+   "forks": 4583,
    "license": "MIT",
    "topics": [
     "agent-skills",
@@ -5043,7 +5081,7 @@
    "html_url": "https://github.com/antfu/skills",
    "description": "Anthony Fu精心策划的代理技能集合。",
    "language": "TypeScript",
-   "stars": 6173,
+   "stars": 6176,
    "forks": 344,
    "license": "MIT",
    "topics": [
@@ -5088,8 +5126,8 @@
    "html_url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering",
    "description": "上下文工程、多代理架构和生产代理系统的代理技能综合集合。在构建、优化或调试需要有效上下文管理的代理系统时使用。",
    "language": "Python",
-   "stars": 18571,
-   "forks": 1536,
+   "stars": 18573,
+   "forks": 1537,
    "license": "MIT",
    "topics": [],
    "pushed_at": "2026-12-24",
@@ -5101,7 +5139,7 @@
     "level": "green",
     "stale": false
    },
-   "updated_today": true
+   "updated_today": false
   },
   {
    "id": "vercel-labs/agent-skills",
@@ -5109,8 +5147,8 @@
    "html_url": "https://github.com/vercel-labs/agent-skills",
    "description": "Vercel 官方智能体技能合集。",
    "language": "JavaScript",
-   "stars": 36302,
-   "forks": 3195,
+   "stars": 36341,
+   "forks": 3198,
    "license": "",
    "topics": [],
    "pushed_at": "2026-12-11",
@@ -5130,7 +5168,7 @@
    "html_url": "https://github.com/OthmanAdi/planning-with-files",
    "description": "为AI编码代理和长期运行的任务提供持久的基于文件的规划。防撞击降价计划、/clear和compaction后的会话恢复、针对上下文腐烂的每回合重新注入、确定性完成门。手工风格。从npm、Claude Code插件市场或npx技能安装。Codex、Cursor、OpenCode、60多个代理。",
    "language": "Shell",
-   "stars": 28766,
+   "stars": 28789,
    "forks": 2374,
    "license": "MIT",
    "topics": [
@@ -5172,8 +5210,8 @@
    "html_url": "https://github.com/anthropics/skills",
    "description": "座席技能的公共存储库",
    "language": "Python",
-   "stars": 211419,
-   "forks": 24675,
+   "stars": 212043,
+   "forks": 24716,
    "license": "",
    "topics": [
     "agent-skills"
@@ -5195,8 +5233,8 @@
    "html_url": "https://github.com/SuperClaude-Org/SuperClaude_Framework",
    "description": "通过专门的命令、认知角色和开发方法增强Claude Code的配置框架。",
    "language": "Python",
-   "stars": 24029,
-   "forks": 1979,
+   "stars": 24032,
+   "forks": 1978,
    "license": "MIT",
    "topics": [],
    "pushed_at": "2026-12-18",
@@ -5216,8 +5254,8 @@
    "html_url": "https://github.com/obra/superpowers",
    "description": "面向 AI Agent 的技能框架与软件开发方法论。",
    "language": "Shell",
-   "stars": 343021,
-   "forks": 30364,
+   "stars": 343438,
+   "forks": 30411,
    "license": "MIT",
    "topics": [
     "ai",
@@ -5238,7 +5276,7 @@
     "level": "green",
     "stale": false
    },
-   "updated_today": true
+   "updated_today": false
   },
   {
    "id": "1EchA/how-to-vibecoding",
@@ -5246,8 +5284,8 @@
    "html_url": "https://github.com/1EchA/how-to-vibecoding",
    "description": "Vibecoding 系列教程：从环境搭建到多智能体协作，涵盖 MCP、Skills、Agent 分工治理",
    "language": null,
-   "stars": 949,
-   "forks": 78,
+   "stars": 950,
+   "forks": 77,
    "license": "MIT",
    "topics": [
     "ai",
@@ -5274,7 +5312,7 @@
    "html_url": "https://github.com/mindfold-ai/Trellis",
    "description": "最好的座席线束。",
    "language": "TypeScript",
-   "stars": 15229,
+   "stars": 15230,
    "forks": 929,
    "license": "AGPL-3.0",
    "topics": [
@@ -5301,8 +5339,8 @@
    "html_url": "https://github.com/DavidHDev/react-bits",
    "description": "动画、交互式和完全可定制的React组件的开源集合，用于构建令人难忘的网站。",
    "language": "JavaScript",
-   "stars": 54954,
-   "forks": 2824,
+   "stars": 55013,
+   "forks": 2831,
    "license": "NOASSERTION",
    "topics": [
     "3d",
@@ -5322,7 +5360,7 @@
     "ui-library",
     "web"
    ],
-   "pushed_at": "2026-12-23",
+   "pushed_at": "2026-12-24",
    "starred_at": "2026-06-12T13:59:34Z",
    "category": "frontend",
    "category_label": "前端 & 设计系统",
@@ -5331,7 +5369,7 @@
     "level": "green",
     "stale": false
    },
-   "updated_today": true
+   "updated_today": false
   },
   {
    "id": "Panniantong/Agent-Reach",
@@ -5339,8 +5377,8 @@
    "html_url": "https://github.com/Panniantong/Agent-Reach",
    "description": "让您的人工智能代理看到整个互联网。阅读和搜索Twitter、Reddit、YouTube、GitHub、Bilibili、XiaoHongShu —一个CLI ，无API费用。",
    "language": "Python",
-   "stars": 123279,
-   "forks": 11204,
+   "stars": 123501,
+   "forks": 11241,
    "license": "MIT",
    "topics": [
     "agent-infrastructure",
@@ -5361,7 +5399,7 @@
     "xiaohongshu",
     "youtube-transcript"
    ],
-   "pushed_at": "2026-12-22",
+   "pushed_at": "2026-12-24",
    "starred_at": "2026-06-12T11:25:06Z",
    "category": "agent",
    "category_label": "AI Agent & Skills",
@@ -5378,8 +5416,8 @@
    "html_url": "https://github.com/shadcn-ui/ui",
    "description": "一组设计精美、易于访问的组件和代码分发平台。可与您最喜爱的框架配合使用。开源。开源代码。",
    "language": "TypeScript",
-   "stars": 131457,
-   "forks": 11139,
+   "stars": 131555,
+   "forks": 11158,
    "license": "MIT",
    "topics": [
     "ai",
@@ -5400,7 +5438,7 @@
     "ui",
     "vite"
    ],
-   "pushed_at": "2026-12-23",
+   "pushed_at": "2026-12-24",
    "starred_at": "2026-06-12T07:17:09Z",
    "category": "tools",
    "category_label": "效率工具",
@@ -5409,7 +5447,7 @@
     "level": "green",
     "stale": false
    },
-   "updated_today": false
+   "updated_today": true
   },
   {
    "id": "iOfficeAI/OfficeCLI",
@@ -5417,8 +5455,8 @@
    "html_url": "https://github.com/iOfficeAI/OfficeCLI",
    "description": "专为 AI 智能体打造的 Office 套件，读写、自动化 Word/Excel/PPT，单二进制免装 Office。",
    "language": "C#",
-   "stars": 34297,
-   "forks": 2358,
+   "stars": 34323,
+   "forks": 2359,
    "license": "Apache-2.0",
    "topics": [
     "agent",
@@ -5453,8 +5491,8 @@
    "html_url": "https://github.com/BigPizzaV3/CodexPlusPlus",
    "description": "An enhanced tool for CodexApp, striving to make Codex better to use and more comfortable 一个CodexApp的增强工具，努力让Codex和其他 AI Agent变得更好用更舒服",
    "language": "Rust",
-   "stars": 33911,
-   "forks": 2235,
+   "stars": 33929,
+   "forks": 2236,
    "license": "AGPL-3.0",
    "topics": [],
    "pushed_at": "2026-12-24",
@@ -5474,7 +5512,7 @@
    "html_url": "https://github.com/anghunk/linuxdo-scripts",
    "description": "LinuxDo Scripts 扩展，功能持续更新，欢迎提出新想法！已上架 Chrome Web Store 和 Firefox 商店！文档地址：https://linuxdo-scripts.zishu.me",
    "language": "Vue",
-   "stars": 2879,
+   "stars": 2880,
    "forks": 99,
    "license": "Apache-2.0",
    "topics": [],
@@ -5495,8 +5533,8 @@
    "html_url": "https://github.com/Wei-Shaw/sub2api",
    "description": "Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。",
    "language": "Go",
-   "stars": 48059,
-   "forks": 10488,
+   "stars": 48114,
+   "forks": 10508,
    "license": "LGPL-3.0",
    "topics": [
     "2api",
@@ -5509,7 +5547,7 @@
     "crs2",
     "gemini"
    ],
-   "pushed_at": "2026-12-24",
+   "pushed_at": "2026-12-25",
    "starred_at": "2026-06-09T09:30:06Z",
    "category": "coding",
    "category_label": "AI 编程 & 工具链",
@@ -5526,8 +5564,8 @@
    "html_url": "https://github.com/mattpocock/skills",
    "description": "面向实战工程师的技能集，直接来自作者的 .agents 目录。",
    "language": "Shell",
-   "stars": 356445,
-   "forks": 30181,
+   "stars": 357115,
+   "forks": 30238,
    "license": "MIT",
    "topics": [],
    "pushed_at": "2026-12-23",
@@ -5547,8 +5585,8 @@
    "html_url": "https://github.com/javaht/claude-desktop-zh-cn",
    "description": "Claude桌面中文补丁（ macOS和Windows ）",
    "language": "PowerShell",
-   "stars": 9430,
-   "forks": 463,
+   "stars": 9448,
+   "forks": 461,
    "license": "MIT",
    "topics": [
     "claude",
@@ -5573,8 +5611,8 @@
    "html_url": "https://github.com/farion1231/cc-switch",
    "description": "Claude Code、Codex、OpenCode、OpenClaw、Grok Build和Hermes Agent的跨平台桌面一体机助手。唯一官方网站： ccswitch.io",
    "language": "Rust",
-   "stars": 163637,
-   "forks": 10601,
+   "stars": 163918,
+   "forks": 10618,
    "license": "MIT",
    "topics": [
     "ai-tools",
@@ -5597,7 +5635,7 @@
     "tauri",
     "wsl-support"
    ],
-   "pushed_at": "2026-12-23",
+   "pushed_at": "2026-12-25",
    "starred_at": "2026-06-03T07:58:41Z",
    "category": "assistant",
    "category_label": "AI 助手 & 应用",
@@ -5614,8 +5652,8 @@
    "html_url": "https://github.com/tauri-apps/tauri",
    "description": "使用Web前端构建更小、更快、更安全的桌面和移动应用程序。",
    "language": "Rust",
-   "stars": 114055,
-   "forks": 4330,
+   "stars": 114156,
+   "forks": 4335,
    "license": "Apache-2.0",
    "topics": [
     "app-framework",
@@ -5645,7 +5683,7 @@
    "html_url": "https://github.com/react/react",
    "description": "Web 和本机用户界面的库。",
    "language": "JavaScript",
-   "stars": 251500,
+   "stars": 251568,
    "forks": 51935,
    "license": "MIT",
    "topics": [
@@ -5656,7 +5694,7 @@
     "react",
     "ui"
    ],
-   "pushed_at": "2026-12-24",
+   "pushed_at": "2026-12-25",
    "starred_at": "2026-06-03T07:58:39Z",
    "category": "frontend",
    "category_label": "前端 & 设计系统",
@@ -5673,7 +5711,7 @@
    "html_url": "https://github.com/op7418/guizang-ppt-skill",
    "description": "AI 智能体技能：生成精美 HTML 幻灯片（电子杂志与瑞士风布局），含图片提示词、社交封面与 WebGL/低功耗演示运行时。",
    "language": "HTML",
-   "stars": 31693,
+   "stars": 31726,
    "forks": 2154,
    "license": "AGPL-3.0",
    "topics": [
@@ -5706,7 +5744,7 @@
    "html_url": "https://github.com/op7418/guizang-social-card-skill",
    "description": "🪧 Claude Code / Codex skill — generate Xiaohongshu carousels & WeChat 21:9+1:1 cover pairs. Editorial × Swiss visual systems, 28 layouts, 10 themes, single-file HTML → PNG. 小红书图文 + 公众号封面对",
    "language": "HTML",
-   "stars": 8643,
+   "stars": 8659,
    "forks": 640,
    "license": "AGPL-3.0",
    "topics": [
@@ -5764,8 +5802,8 @@
    "html_url": "https://github.com/hugohe3/ppt-master",
    "description": "AI 把文档或主题直接生成为原生 PPT，含原生形状、转场动画、图表表格、语音旁白，支持自定义模板。",
    "language": "Python",
-   "stars": 86598,
-   "forks": 6658,
+   "stars": 86796,
+   "forks": 6663,
    "license": "MIT",
    "topics": [
     "ai-agent",
@@ -5788,7 +5826,7 @@
     "level": "green",
     "stale": false
    },
-   "updated_today": true
+   "updated_today": false
   },
   {
    "id": "YD4223/aihub",
@@ -5796,11 +5834,11 @@
    "html_url": "https://github.com/YD4223/aihub",
    "description": "AI Hub - 全球AI工具聚合平台** 是一个开源且免费的AI工具导航站，致力于为用户一站式发现、筛选和比较全球范围内的优质AI工具。平台目前已收录1183+款AI工具，覆盖聊天对话、图像生成、视频处理、代码助手等16大分类，并且每日持续更新最新的AI资讯。除了工具导航，还汇集了开源项目推荐、趋势排行榜、用户分享社区等实用功能。网站采用赛博朋克风格的UI设计，支持强大的搜索与筛选功能，帮助用户快速定位所需AI工具。项目完全开源，欢迎AI爱好者和开发者共同参与建设。",
    "language": "TypeScript",
-   "stars": 211,
+   "stars": 212,
    "forks": 38,
    "license": "MIT",
    "topics": [],
-   "pushed_at": "2026-12-05",
+   "pushed_at": "2026-12-25",
    "starred_at": "2026-05-28T02:19:19Z",
    "category": "info",
    "category_label": "资讯聚合 & 信息抓取",
@@ -5809,7 +5847,7 @@
     "level": "green",
     "stale": false
    },
-   "updated_today": false
+   "updated_today": true
   },
   {
    "id": "Jermic/awesome-aiart-pics-prompts",
@@ -5817,7 +5855,7 @@
    "html_url": "https://github.com/Jermic/awesome-aiart-pics-prompts",
    "description": "🎨 精选 3000+ Gemini Nano Banana Pro 高质量提示词与生成案例 | 涵盖摄影、设计、艺术、营销等多领域 | 双语支持 | JSON 格式",
    "language": null,
-   "stars": 647,
+   "stars": 648,
    "forks": 62,
    "license": "",
    "topics": [
@@ -5884,11 +5922,11 @@
    "html_url": "https://github.com/multica-ai/multica",
    "description": "将问题分配给Claude Code、Codex、Cursor和另外17个编码代理，如团队成员--开源和自托管。",
    "language": "Go",
-   "stars": 61577,
-   "forks": 8089,
+   "stars": 61732,
+   "forks": 8115,
    "license": "NOASSERTION",
    "topics": [],
-   "pushed_at": "2026-12-24",
+   "pushed_at": "2026-12-25",
    "starred_at": "2026-05-14T13:34:46Z",
    "category": "tools",
    "category_label": "效率工具",
@@ -5905,8 +5943,8 @@
    "html_url": "https://github.com/handsomestWei/patent-disclosure-skill",
    "description": "中国专利.skill：专利点挖掘与交底书（发明/实用/外观）编写，通俗解读专利，嗅探政策动向，辅助审查答复。",
    "language": "Python",
-   "stars": 14531,
-   "forks": 1558,
+   "stars": 14546,
+   "forks": 1556,
    "license": "MIT",
    "topics": [
     "chinese",
@@ -5915,7 +5953,7 @@
     "patent",
     "skill"
    ],
-   "pushed_at": "2026-12-24",
+   "pushed_at": "2026-12-25",
    "starred_at": "2026-05-14T13:30:48Z",
    "category": "business",
    "category_label": "商业 · 一人公司与知产",
@@ -5932,8 +5970,8 @@
    "html_url": "https://github.com/Fokkyp/SoftwareCopyright-Skill",
    "description": "中国软件著作权申请材料 生成器 Skills，本 Skills 通过阅读本地项目，自动生成全套 .docx 软著申请材料，全开源，无须再付费购买任何软著申请服务",
    "language": "Python",
-   "stars": 6848,
-   "forks": 951,
+   "stars": 6856,
+   "forks": 950,
    "license": "AGPL-3.0",
    "topics": [],
    "pushed_at": "2026-12-03",
@@ -5953,8 +5991,8 @@
    "html_url": "https://github.com/tinyhumansai/openhuman",
    "description": "您的个人人工智能超级智能。一个能够构建本地第一人生记忆的大脑，一个精彩的客服代表队伍和工作流程协调者，以及一位深入的研究人员。",
    "language": "Rust",
-   "stars": 43303,
-   "forks": 4251,
+   "stars": 43323,
+   "forks": 4249,
    "license": "GPL-3.0",
    "topics": [
     "agent-orchestration",
@@ -5987,8 +6025,8 @@
    "html_url": "https://github.com/dsd2077/CyberVerse",
    "description": "Self hosted, real-time digital human agent platform. Build voice-first AI agents with WebRTC, persona memory, tools, RAG, and optional digital-human video.",
    "language": "Python",
-   "stars": 2176,
-   "forks": 424,
+   "stars": 2183,
+   "forks": 427,
    "license": "GPL-3.0",
    "topics": [
     "ai-agents",
@@ -6004,7 +6042,7 @@
     "voice-assistant",
     "webrtc"
    ],
-   "pushed_at": "2026-12-23",
+   "pushed_at": "2026-12-24",
    "starred_at": "2026-05-14T13:30:23Z",
    "category": "video",
    "category_label": "AI 视频创作",
@@ -6021,7 +6059,7 @@
    "html_url": "https://github.com/NanmiCoder/cc-haha",
    "description": "本地优先的跨平台桌面工作台，面向 Claude Code / 智能体：多智能体、Git worktree、代码 diff、技能市场、多模型、Computer Use，并支持微信/飞书/钉钉/Telegram 等接入。",
    "language": "TypeScript",
-   "stars": 15919,
+   "stars": 15922,
    "forks": 8599,
    "license": "NOASSERTION",
    "topics": [
@@ -6078,7 +6116,7 @@
    "html_url": "https://github.com/yaobiao131/downkyicore",
    "description": "哔哩下载姬(跨平台版)downkyi，哔哩哔哩网站视频下载工具，支持批量下载，支持8K、HDR、杜比视界，提供工具箱（音视频提取、去水印等）。",
    "language": null,
-   "stars": 7472,
+   "stars": 7473,
    "forks": 589,
    "license": "",
    "topics": [

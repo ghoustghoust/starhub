@@ -209,5 +209,12 @@
  "KettuAI/Kettu": "coding",
  "dsd2077/CyberVerse": "video",
  "lokicorvus/crosspet": "video",
- "thtbee/nectarlink": "tools"
+ "thtbee/nectarlink": "tools",
+ "Shubhamsaboo/awesome-llm-apps": "tools",
+ "egoist/mygo": "frontend",
+ "gwevans/skills": "agent",
+ "flohoeller/affectui": "frontend",
+ "caelyreth/incipit": "tools",
+ "wibus-wee/see": "tools",
+ "hyoban/peek": "tools"
 }

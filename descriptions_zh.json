@@ -895,5 +895,11 @@
  "yyexee/crawl4ai": "Crawl4AI —— 改编自一个热门项目",
  "binkljinokef/twenty": "20——改编自一个热门项目",
  "casoukmilert/erpnext": "erpnext——改编自一个热门项目",
- "zeeekh35k/lightpanda": "lightpanda —— 改编自热门项目"
+ "zeeekh35k/lightpanda": "lightpanda —— 改编自热门项目",
+ "microsoft/agent-lightning": "AI 智能体的绝对训练师。",
+ "google/magika": "基于人工智能的文件内容类型检测，快速且准确",
+ "CyberTofue/Superintelligence-1": "超级智能 1：7290 万参数的 SOTA 前沿推理语言模型",
+ "EynaExp/reva": "REVA —— 逆向一切。一款自托管的逆向工程工作台，集成AI分析师、单文件沙箱及MCP工具链。",
+ "moysesinsan23/clickup-full-bajaren": "将 AI 助手连接到 ClickUp，并通过本地 MCP 服务器调用 API 操作。",
+ "galfrevn/typ0": "志在成为第一。最快、最轻的终端编码智能体，随时随地运行。"
 }

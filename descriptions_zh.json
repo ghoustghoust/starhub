@@ -901,5 +901,9 @@
  "CyberTofue/Superintelligence-1": "超级智能 1：7290 万参数的 SOTA 前沿推理语言模型",
  "EynaExp/reva": "REVA —— 逆向一切。一款自托管的逆向工程工作台，集成AI分析师、单文件沙箱及MCP工具链。",
  "moysesinsan23/clickup-full-bajaren": "将 AI 助手连接到 ClickUp，并通过本地 MCP 服务器调用 API 操作。",
- "galfrevn/typ0": "志在成为第一。最快、最轻的终端编码智能体，随时随地运行。"
+ "galfrevn/typ0": "志在成为第一。最快、最轻的终端编码智能体，随时随地运行。",
+ "78/xiaozhi-esp32": "XiaoZhi AI · Real-time voice & multimodal AI interaction system for smart hardware — open-source ESP32 implementation & open protocols (companions, AI toys, smart devices, MCP) | 小智 AI · 面向智能硬件的实时语音与多模态 AI 交互系统（开源 ESP32 硬件端实现与通信协议，支持陪伴机器人、AI 玩具等智能设备及 MCP 控制）",
+ "oy-ai/konyok": "基于 Rust 的 macOS Apple 芯片本地大语言模型推理引擎。在 64 个并行请求下，性能是 llama.cpp 的两倍以上。提供兼容 OpenAI 的服务器、GGUF 支持、连续批处理以及 MTP。",
+ "binkljinokef/codex-prompts": "精选 Codex CLI 提示词、AGENTS.md 配方及配置代码片段库",
+ "joranemla/system-prompts-ai-tools": "这个归档文件是什么？"
 }

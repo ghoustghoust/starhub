@@ -906,5 +906,6 @@
  "oy-ai/konyok": "基于 Rust 的 macOS Apple 芯片本地大语言模型推理引擎。在 64 个并行请求下，性能是 llama.cpp 的两倍以上。提供兼容 OpenAI 的服务器、GGUF 支持、连续批处理以及 MTP。",
  "binkljinokef/codex-prompts": "精选 Codex CLI 提示词、AGENTS.md 配方及配置代码片段库",
  "joranemla/system-prompts-ai-tools": "这个归档文件是什么？",
- "david-pigent/self-improving-ai-tools": "每日AI工具从纠正中学习，凭据在Robinhood链上封存。"
+ "david-pigent/self-improving-ai-tools": "每日AI工具从纠正中学习，凭据在Robinhood链上封存。",
+ "zhengxinlan1995-code/Atelier-Canvas": "Atelier Canvas — AI-powered infinite canvas creative desktop studio (Tauri + React + MCP) · 守护设计师的肝和钱包"
 }

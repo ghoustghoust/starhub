@@ -907,5 +907,9 @@
  "binkljinokef/codex-prompts": "精选 Codex CLI 提示词、AGENTS.md 配方及配置代码片段库",
  "joranemla/system-prompts-ai-tools": "这个归档文件是什么？",
  "david-pigent/self-improving-ai-tools": "每日AI工具从纠正中学习，凭据在Robinhood链上封存。",
- "zhengxinlan1995-code/Atelier-Canvas": "Atelier Canvas — AI-powered infinite canvas creative desktop studio (Tauri + React + MCP) · 守护设计师的肝和钱包"
+ "zhengxinlan1995-code/Atelier-Canvas": "Atelier Canvas — AI-powered infinite canvas creative desktop studio (Tauri + React + MCP) · 守护设计师的肝和钱包",
+ "Callout-Studio/meet-callout-studio-video": "Remotion 代码、素材以及使用 AI 制作“Meet Callout Studio”发布视频的逐步指南。",
+ "inclusionAI/GroovaMusic": "GroovaMusic：一种基于稳定自回归文本到音乐模型及连续表示的端到端音乐生成智能体",
+ "lodge-data/lodge": "面向全企业的 AI。开源的业务级基础设施，供人与 AI 智能体共同构建。",
+ "messaoud-pgr/ai-voice-changer-latest": "AI 变声器：适用于 Windows 的便携式音频工具包。支持本地配置、实时语音处理管道，且 x64 依赖项极少。"
 }
